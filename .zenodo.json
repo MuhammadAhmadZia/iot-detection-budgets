@@ -1,0 +1,14 @@
+{
+  "title": "Code, result tables and energy measurements for attack-specific detection budgets",
+  "upload_type": "software",
+  "description": "Code, data samples, result tables and energy measurements for the paper \"Attack-Specific Model Size and Energy Budgets for IoT Intrusion Detection\". The code is under the MIT License. The data samples (from IoT-PRISM 1.3), result tables and figures are under CC BY 4.0.",
+  "creators": [
+    {"name": "Rafique, Ayesha", "affiliation": "The University of Lahore"},
+    {"name": "Zia, Muhammad Ahmad", "affiliation": "The University of Lahore", "orcid": "0000-0002-3208-6246"},
+    {"name": "Habib-ur-Rahman", "affiliation": "The University of Lahore"},
+    {"name": "Muzammal, Syeda Mariam", "affiliation": "Taylor's University"}
+  ],
+  "license": "MIT",
+  "keywords": ["Internet of Things", "intrusion detection", "gradient boosted trees", "MITRE ATT&CK", "energy measurement"],
+  "related_identifiers": [{"identifier": "10.5281/zenodo.24382005", "relation": "isDerivedFrom", "scheme": "doi"}]
+}

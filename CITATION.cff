@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Code, result tables and energy measurements for attack-specific detection budgets"
+type: software
+license: MIT
+repository-code: "https://github.com/MuhammadAhmadZia/iot-detection-budgets"
+authors:
+  - {family-names: Rafique, given-names: Ayesha, affiliation: "The University of Lahore"}
+  - {family-names: Zia, given-names: Muhammad Ahmad, affiliation: "The University of Lahore", orcid: "https://orcid.org/0000-0002-3208-6246"}
+  - {given-names: Habib-ur-Rahman, affiliation: "The University of Lahore"}
+  - {family-names: Muzammal, given-names: Syeda Mariam, affiliation: "Taylor's University"}

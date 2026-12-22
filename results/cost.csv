@@ -1,0 +1,91 @@
+dataset,technique,model,depth,trees,split_nodes,model_kb,test_f1,stage_a_test_f1,single_row_us_median,single_row_us_p90,batch_us_per_row
+CICIoT2023,ACK fragmentation flood,knee,1,1,1,6.9,0.9813,0.9813,22.7,32.2,0.526
+CICIoT2023,ACK fragmentation flood,ceiling,1,1,1,6.9,0.9813,0.9813,23.6,30.3,0.565
+CICIoT2023,ARP spoofing,knee,6,70,2819,323.0,0.9362,0.9362,25.5,32.1,1.981
+CICIoT2023,ARP spoofing,ceiling,6,200,7469,861.7,0.9403,0.9403,28.5,39.4,5.154
+CICIoT2023,Dictionary brute force,knee,1,70,70,32.0,0.8326,0.8326,25.1,33.3,1.093
+CICIoT2023,Dictionary brute force,ceiling,1,150,150,61.0,0.8453,0.8453,25.4,34.1,1.728
+CICIoT2023,HTTP flood,knee,1,30,30,17.6,0.9186,0.9186,23.5,29.8,0.752
+CICIoT2023,HTTP flood,ceiling,1,150,150,61.3,0.9139,0.9139,26.1,39.3,1.801
+CICIoT2023,Host discovery,knee,6,2,47,12.3,0.9858,0.9858,23.1,28.8,0.519
+CICIoT2023,Host discovery,ceiling,6,70,2555,295.9,0.923,0.923,24.6,33.5,1.925
+CICIoT2023,ICMP flood,knee,1,1,1,7.0,0.953,0.953,22.7,28.5,0.53
+CICIoT2023,ICMP flood,ceiling,1,1,1,7.0,0.953,0.953,23.1,28.7,0.522
+CICIoT2023,ICMP fragmentation flood,knee,1,1,1,6.9,0.996,0.996,23.3,35.2,0.563
+CICIoT2023,ICMP fragmentation flood,ceiling,3,15,86,19.5,0.99,0.99,23.8,30.2,0.698
+CICIoT2023,OS scan,knee,1,1,1,7.0,0.9932,0.9932,22.6,27.9,0.503
+CICIoT2023,OS scan,ceiling,1,50,50,24.8,0.9965,0.9965,23.0,28.2,0.814
+CICIoT2023,PSH-ACK flood,knee,1,2,2,7.3,0.9242,0.9242,23.0,28.2,0.549
+CICIoT2023,PSH-ACK flood,ceiling,1,50,50,24.7,0.9242,0.9242,23.6,34.5,0.934
+CICIoT2023,Port scan,knee,1,1,1,7.0,0.9978,0.9978,24.4,31.7,0.508
+CICIoT2023,Port scan,ceiling,6,15,287,40.9,0.9948,0.9948,24.4,31.0,0.693
+CICIoT2023,RST-FIN flood,knee,1,2,2,7.3,0.9934,0.9934,25.0,40.5,0.541
+CICIoT2023,RST-FIN flood,ceiling,3,2,9,8.1,0.9846,0.9846,23.5,31.3,0.55
+CICIoT2023,SQL injection,knee,3,70,472,75.3,0.881,0.881,25.0,33.5,1.513
+CICIoT2023,SQL injection,ceiling,3,150,1022,156.3,0.8571,0.8571,25.5,32.1,2.489
+CICIoT2023,SYN flood,knee,6,1,19,9.0,0.6829,0.6829,22.2,27.6,0.49
+CICIoT2023,SYN flood,ceiling,3,100,628,98.8,0.9859,0.9859,23.6,29.5,2.032
+CICIoT2023,Slowloris,knee,3,20,138,26.3,0.9221,0.9221,23.3,30.2,0.842
+CICIoT2023,Slowloris,ceiling,3,150,1009,154.0,0.987,0.987,26.6,34.3,3.407
+CICIoT2023,SynonymousIP flood,knee,3,1,4,7.3,0.9949,0.9949,22.8,30.0,0.543
+CICIoT2023,SynonymousIP flood,ceiling,1,7,7,9.1,0.998,0.998,22.6,28.1,0.581
+CICIoT2023,TCP flood,knee,1,1,1,6.9,0.9968,0.9968,23.7,35.8,0.499
+CICIoT2023,TCP flood,ceiling,1,3,3,7.7,0.9973,0.9973,22.7,29.5,0.479
+CICIoT2023,UDP flood,knee,3,1,7,7.6,0.9696,0.9696,24.0,36.4,0.574
+CICIoT2023,UDP flood,ceiling,1,100,100,42.9,0.9927,0.9927,24.3,27.9,1.322
+CICIoT2023,UDP fragmentation flood,knee,3,1,6,7.5,0.998,0.998,23.4,31.4,0.558
+CICIoT2023,UDP fragmentation flood,ceiling,3,3,20,9.5,0.998,0.998,24.0,31.1,0.581
+CICIoT2023,Vulnerability scan,knee,6,15,390,51.6,0.5021,0.5021,23.4,28.6,0.718
+CICIoT2023,Vulnerability scan,ceiling,6,200,6917,812.0,0.5884,0.5884,28.1,37.2,5.137
+CIC-IIoT-2025,ACK fragmentation flood,knee,3,1,6,7.6,0.9981,0.9981,22.4,27.2,0.495
+CIC-IIoT-2025,ACK fragmentation flood,ceiling,3,2,13,8.6,0.9981,0.9981,22.6,26.0,0.498
+CIC-IIoT-2025,ARP spoofing,knee,3,30,200,35.5,0.9894,0.9894,23.4,27.3,0.86
+CIC-IIoT-2025,ARP spoofing,ceiling,3,150,1022,154.8,0.9952,0.9952,24.4,33.9,2.249
+CIC-IIoT-2025,Dictionary brute force,knee,6,2,55,13.3,0.959,0.959,24.1,37.5,0.538
+CIC-IIoT-2025,Dictionary brute force,ceiling,3,70,490,76.5,0.8735,0.8735,25.4,35.2,1.451
+CIC-IIoT-2025,HTTP flood,knee,3,20,136,26.2,0.9425,0.9425,23.8,29.7,0.764
+CIC-IIoT-2025,HTTP flood,ceiling,3,30,204,35.9,0.95,0.95,24.2,32.5,0.912
+CIC-IIoT-2025,Host discovery,knee,6,5,165,25.5,0.99,0.99,23.5,31.3,0.578
+CIC-IIoT-2025,Host discovery,ceiling,3,200,1351,202.0,0.9962,0.9962,26.2,34.8,3.099
+CIC-IIoT-2025,ICMP flood,knee,3,1,6,7.6,0.9877,0.9877,22.9,28.6,0.476
+CIC-IIoT-2025,ICMP flood,ceiling,1,50,50,24.9,0.9937,0.9937,23.4,28.8,0.768
+CIC-IIoT-2025,ICMP fragmentation flood,knee,1,1,1,7.0,1.0,1.0,22.7,33.2,0.477
+CIC-IIoT-2025,ICMP fragmentation flood,ceiling,1,1,1,7.0,1.0,1.0,23.3,34.0,0.507
+CIC-IIoT-2025,OS scan,knee,3,1,7,7.7,1.0,1.0,22.0,26.9,0.546
+CIC-IIoT-2025,OS scan,ceiling,6,2,35,11.0,1.0,1.0,22.0,26.6,0.54
+CIC-IIoT-2025,PSH-ACK flood,knee,3,1,6,7.6,0.9967,0.9967,23.1,29.4,0.518
+CIC-IIoT-2025,PSH-ACK flood,ceiling,3,2,13,8.6,0.9993,0.9993,22.9,32.0,0.48
+CIC-IIoT-2025,Port scan,knee,3,1,6,7.6,0.9992,0.9992,23.2,30.6,0.464
+CIC-IIoT-2025,Port scan,ceiling,3,2,12,8.5,0.9996,0.9996,23.2,28.6,0.494
+CIC-IIoT-2025,RST-FIN flood,knee,3,1,7,7.7,1.0,1.0,23.2,29.1,0.471
+CIC-IIoT-2025,RST-FIN flood,ceiling,3,1,7,7.7,1.0,1.0,23.3,31.5,0.467
+CIC-IIoT-2025,SQL injection,knee,3,2,12,8.5,0.9737,0.9737,22.8,28.9,0.484
+CIC-IIoT-2025,SQL injection,ceiling,1,200,200,79.8,0.9997,0.9997,25.0,36.2,2.049
+CIC-IIoT-2025,SYN flood,knee,3,1,7,7.7,0.9967,0.9967,23.2,27.9,0.542
+CIC-IIoT-2025,SYN flood,ceiling,3,2,13,8.6,0.9866,0.9866,23.2,29.0,0.505
+CIC-IIoT-2025,Slowloris,knee,3,3,19,9.5,0.9779,0.9779,23.7,32.8,0.535
+CIC-IIoT-2025,Slowloris,ceiling,3,50,346,56.0,0.9955,0.9955,23.9,30.3,1.128
+CIC-IIoT-2025,SynonymousIP flood,knee,3,1,6,7.6,0.9992,0.9992,23.3,27.5,0.516
+CIC-IIoT-2025,SynonymousIP flood,ceiling,3,2,12,8.5,0.9992,0.9992,23.2,31.0,0.508
+CIC-IIoT-2025,TCP flood,knee,1,1,1,7.0,0.996,0.996,22.8,26.4,0.498
+CIC-IIoT-2025,TCP flood,ceiling,3,3,16,9.2,1.0,1.0,23.5,32.0,0.512
+CIC-IIoT-2025,UDP flood,knee,1,2,2,7.4,0.9967,0.9967,22.5,27.0,0.5
+CIC-IIoT-2025,UDP flood,ceiling,1,50,50,24.8,1.0,1.0,24.2,31.6,0.816
+CIC-IIoT-2025,UDP fragmentation flood,knee,1,1,1,7.0,0.9987,0.9987,22.9,27.9,0.502
+CIC-IIoT-2025,UDP fragmentation flood,ceiling,1,1,1,7.0,0.9987,0.9987,22.4,29.5,0.495
+CIC-IIoT-2025,Vulnerability scan,knee,3,7,46,13.5,0.9754,0.9754,22.9,28.6,0.56
+CIC-IIoT-2025,Vulnerability scan,ceiling,3,200,1188,189.7,0.9789,0.9789,24.6,32.8,2.946
+CICIoMT2024,ICMP flood,knee,1,1,1,6.9,0.9884,0.9884,22.6,28.2,0.47
+CICIoMT2024,ICMP flood,ceiling,1,20,20,13.9,0.998,0.998,23.1,30.0,0.598
+CICIoMT2024,OS scan,knee,3,1,7,7.6,0.9984,0.9984,22.9,30.9,0.571
+CICIoMT2024,OS scan,ceiling,3,4,27,10.5,0.9984,0.9984,23.1,34.1,0.576
+CICIoMT2024,Port scan,knee,3,1,7,7.6,0.9986,0.9986,23.5,38.9,0.563
+CICIoMT2024,Port scan,ceiling,6,2,31,10.5,0.9993,0.9993,23.6,32.2,0.574
+CICIoMT2024,SYN flood,knee,1,1,1,7.0,0.9994,0.9994,22.9,31.3,0.476
+CICIoMT2024,SYN flood,ceiling,1,1,1,7.0,0.9994,0.9994,23.4,30.4,0.503
+CICIoMT2024,TCP flood,knee,1,1,1,6.9,0.9879,0.9879,22.4,33.5,0.495
+CICIoMT2024,TCP flood,ceiling,3,1,5,7.4,0.9987,0.9987,22.6,28.6,0.51
+CICIoMT2024,UDP flood,knee,1,5,5,8.4,0.9975,0.9975,23.0,35.0,0.48
+CICIoMT2024,UDP flood,ceiling,3,2,13,8.5,0.9975,0.9975,22.4,27.8,0.483
+CICIoMT2024,Vulnerability scan,knee,3,1,7,7.6,0.9971,0.9971,22.1,28.8,0.56
+CICIoMT2024,Vulnerability scan,ceiling,3,5,35,11.6,0.9955,0.9955,22.7,29.4,0.609

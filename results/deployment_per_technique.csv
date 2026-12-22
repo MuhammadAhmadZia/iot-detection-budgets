@@ -1,0 +1,271 @@
+dataset,scheme,technique,recall
+CICIoT2023,one attack detector (knee),ACK fragmentation flood,1.0
+CICIoT2023,one attack detector (knee),ARP spoofing,0.959
+CICIoT2023,one attack detector (knee),Dictionary brute force,0.9813
+CICIoT2023,one attack detector (knee),HTTP flood,1.0
+CICIoT2023,one attack detector (knee),Host discovery,0.9919
+CICIoT2023,one attack detector (knee),ICMP flood,1.0
+CICIoT2023,one attack detector (knee),ICMP fragmentation flood,0.996
+CICIoT2023,one attack detector (knee),OS scan,0.9975
+CICIoT2023,one attack detector (knee),PSH-ACK flood,1.0
+CICIoT2023,one attack detector (knee),Port scan,0.9978
+CICIoT2023,one attack detector (knee),RST-FIN flood,1.0
+CICIoT2023,one attack detector (knee),SQL injection,0.9944
+CICIoT2023,one attack detector (knee),SYN flood,0.9943
+CICIoT2023,one attack detector (knee),Slowloris,0.9899
+CICIoT2023,one attack detector (knee),SynonymousIP flood,1.0
+CICIoT2023,one attack detector (knee),TCP flood,0.9979
+CICIoT2023,one attack detector (knee),UDP flood,0.9989
+CICIoT2023,one attack detector (knee),UDP fragmentation flood,0.998
+CICIoT2023,one attack detector (knee),Vulnerability scan,0.93
+CICIoT2023,one attack detector (ceiling),ACK fragmentation flood,1.0
+CICIoT2023,one attack detector (ceiling),ARP spoofing,0.9724
+CICIoT2023,one attack detector (ceiling),Dictionary brute force,1.0
+CICIoT2023,one attack detector (ceiling),HTTP flood,0.999
+CICIoT2023,one attack detector (ceiling),Host discovery,0.9902
+CICIoT2023,one attack detector (ceiling),ICMP flood,0.998
+CICIoT2023,one attack detector (ceiling),ICMP fragmentation flood,1.0
+CICIoT2023,one attack detector (ceiling),OS scan,0.9975
+CICIoT2023,one attack detector (ceiling),PSH-ACK flood,1.0
+CICIoT2023,one attack detector (ceiling),Port scan,0.9978
+CICIoT2023,one attack detector (ceiling),RST-FIN flood,1.0
+CICIoT2023,one attack detector (ceiling),SQL injection,0.9944
+CICIoT2023,one attack detector (ceiling),SYN flood,0.9943
+CICIoT2023,one attack detector (ceiling),Slowloris,0.998
+CICIoT2023,one attack detector (ceiling),SynonymousIP flood,1.0
+CICIoT2023,one attack detector (ceiling),TCP flood,0.9979
+CICIoT2023,one attack detector (ceiling),UDP flood,1.0
+CICIoT2023,one attack detector (ceiling),UDP fragmentation flood,0.998
+CICIoT2023,one attack detector (ceiling),Vulnerability scan,0.9638
+CICIoT2023,tactic bank (knee),ACK fragmentation flood,1.0
+CICIoT2023,tactic bank (knee),ARP spoofing,0.9691
+CICIoT2023,tactic bank (knee),Dictionary brute force,0.7387
+CICIoT2023,tactic bank (knee),HTTP flood,0.9137
+CICIoT2023,tactic bank (knee),Host discovery,0.9786
+CICIoT2023,tactic bank (knee),ICMP flood,0.998
+CICIoT2023,tactic bank (knee),ICMP fragmentation flood,0.992
+CICIoT2023,tactic bank (knee),OS scan,0.9905
+CICIoT2023,tactic bank (knee),PSH-ACK flood,1.0
+CICIoT2023,tactic bank (knee),Port scan,0.9969
+CICIoT2023,tactic bank (knee),RST-FIN flood,1.0
+CICIoT2023,tactic bank (knee),SQL injection,0.9
+CICIoT2023,tactic bank (knee),SYN flood,0.9943
+CICIoT2023,tactic bank (knee),Slowloris,0.7827
+CICIoT2023,tactic bank (knee),SynonymousIP flood,1.0
+CICIoT2023,tactic bank (knee),TCP flood,0.9979
+CICIoT2023,tactic bank (knee),UDP flood,0.9989
+CICIoT2023,tactic bank (knee),UDP fragmentation flood,0.994
+CICIoT2023,tactic bank (knee),Vulnerability scan,0.5
+CICIoT2023,technique bank (knee),ACK fragmentation flood,1.0
+CICIoT2023,technique bank (knee),ARP spoofing,0.9645
+CICIoT2023,technique bank (knee),Dictionary brute force,0.7328
+CICIoT2023,technique bank (knee),HTTP flood,0.9584
+CICIoT2023,technique bank (knee),Host discovery,0.9833
+CICIoT2023,technique bank (knee),ICMP flood,0.996
+CICIoT2023,technique bank (knee),ICMP fragmentation flood,0.992
+CICIoT2023,technique bank (knee),OS scan,0.99
+CICIoT2023,technique bank (knee),PSH-ACK flood,1.0
+CICIoT2023,technique bank (knee),Port scan,0.9974
+CICIoT2023,technique bank (knee),RST-FIN flood,1.0
+CICIoT2023,technique bank (knee),SQL injection,0.85
+CICIoT2023,technique bank (knee),SYN flood,0.9943
+CICIoT2023,technique bank (knee),Slowloris,0.9155
+CICIoT2023,technique bank (knee),SynonymousIP flood,1.0
+CICIoT2023,technique bank (knee),TCP flood,0.9979
+CICIoT2023,technique bank (knee),UDP flood,0.9774
+CICIoT2023,technique bank (knee),UDP fragmentation flood,0.996
+CICIoT2023,technique bank (knee),Vulnerability scan,0.4976
+CICIoT2023,technique bank (ceiling),ACK fragmentation flood,1.0
+CICIoT2023,technique bank (ceiling),ARP spoofing,0.9524
+CICIoT2023,technique bank (ceiling),Dictionary brute force,0.7328
+CICIoT2023,technique bank (ceiling),HTTP flood,0.9615
+CICIoT2023,technique bank (ceiling),Host discovery,0.9902
+CICIoT2023,technique bank (ceiling),ICMP flood,0.996
+CICIoT2023,technique bank (ceiling),ICMP fragmentation flood,0.992
+CICIoT2023,technique bank (ceiling),OS scan,0.995
+CICIoT2023,technique bank (ceiling),PSH-ACK flood,1.0
+CICIoT2023,technique bank (ceiling),Port scan,0.9974
+CICIoT2023,technique bank (ceiling),RST-FIN flood,1.0
+CICIoT2023,technique bank (ceiling),SQL injection,0.7667
+CICIoT2023,technique bank (ceiling),SYN flood,0.9943
+CICIoT2023,technique bank (ceiling),Slowloris,0.992
+CICIoT2023,technique bank (ceiling),SynonymousIP flood,1.0
+CICIoT2023,technique bank (ceiling),TCP flood,0.9979
+CICIoT2023,technique bank (ceiling),UDP flood,0.9955
+CICIoT2023,technique bank (ceiling),UDP fragmentation flood,0.996
+CICIoT2023,technique bank (ceiling),Vulnerability scan,0.4903
+CICIoT2023,one multi-class model (knee),ACK fragmentation flood,0.9762
+CICIoT2023,one multi-class model (knee),ARP spoofing,0.9331
+CICIoT2023,one multi-class model (knee),Dictionary brute force,0.7731
+CICIoT2023,one multi-class model (knee),HTTP flood,0.9865
+CICIoT2023,one multi-class model (knee),Host discovery,0.9838
+CICIoT2023,one multi-class model (knee),ICMP flood,0.998
+CICIoT2023,one multi-class model (knee),ICMP fragmentation flood,0.992
+CICIoT2023,one multi-class model (knee),OS scan,0.995
+CICIoT2023,one multi-class model (knee),PSH-ACK flood,1.0
+CICIoT2023,one multi-class model (knee),Port scan,0.9974
+CICIoT2023,one multi-class model (knee),RST-FIN flood,1.0
+CICIoT2023,one multi-class model (knee),SQL injection,0.9556
+CICIoT2023,one multi-class model (knee),SYN flood,0.9943
+CICIoT2023,one multi-class model (knee),Slowloris,0.994
+CICIoT2023,one multi-class model (knee),SynonymousIP flood,1.0
+CICIoT2023,one multi-class model (knee),TCP flood,0.9979
+CICIoT2023,one multi-class model (knee),UDP flood,0.9989
+CICIoT2023,one multi-class model (knee),UDP fragmentation flood,0.998
+CICIoT2023,one multi-class model (knee),Vulnerability scan,0.628
+CIC-IIoT-2025,one attack detector (knee),ACK fragmentation flood,0.9962
+CIC-IIoT-2025,one attack detector (knee),ARP spoofing,0.9634
+CIC-IIoT-2025,one attack detector (knee),Dictionary brute force,0.9845
+CIC-IIoT-2025,one attack detector (knee),HTTP flood,1.0
+CIC-IIoT-2025,one attack detector (knee),Host discovery,0.9783
+CIC-IIoT-2025,one attack detector (knee),ICMP flood,1.0
+CIC-IIoT-2025,one attack detector (knee),ICMP fragmentation flood,1.0
+CIC-IIoT-2025,one attack detector (knee),OS scan,1.0
+CIC-IIoT-2025,one attack detector (knee),PSH-ACK flood,1.0
+CIC-IIoT-2025,one attack detector (knee),Port scan,1.0
+CIC-IIoT-2025,one attack detector (knee),RST-FIN flood,1.0
+CIC-IIoT-2025,one attack detector (knee),SQL injection,0.9994
+CIC-IIoT-2025,one attack detector (knee),SYN flood,1.0
+CIC-IIoT-2025,one attack detector (knee),Slowloris,0.9962
+CIC-IIoT-2025,one attack detector (knee),SynonymousIP flood,1.0
+CIC-IIoT-2025,one attack detector (knee),TCP flood,1.0
+CIC-IIoT-2025,one attack detector (knee),UDP flood,1.0
+CIC-IIoT-2025,one attack detector (knee),UDP fragmentation flood,1.0
+CIC-IIoT-2025,one attack detector (knee),Vulnerability scan,1.0
+CIC-IIoT-2025,one attack detector (ceiling),ACK fragmentation flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),ARP spoofing,0.9961
+CIC-IIoT-2025,one attack detector (ceiling),Dictionary brute force,0.9992
+CIC-IIoT-2025,one attack detector (ceiling),HTTP flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),Host discovery,0.9991
+CIC-IIoT-2025,one attack detector (ceiling),ICMP flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),ICMP fragmentation flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),OS scan,1.0
+CIC-IIoT-2025,one attack detector (ceiling),PSH-ACK flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),Port scan,1.0
+CIC-IIoT-2025,one attack detector (ceiling),RST-FIN flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),SQL injection,1.0
+CIC-IIoT-2025,one attack detector (ceiling),SYN flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),Slowloris,0.9962
+CIC-IIoT-2025,one attack detector (ceiling),SynonymousIP flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),TCP flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),UDP flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),UDP fragmentation flood,1.0
+CIC-IIoT-2025,one attack detector (ceiling),Vulnerability scan,1.0
+CIC-IIoT-2025,tactic bank (knee),ACK fragmentation flood,0.9714
+CIC-IIoT-2025,tactic bank (knee),ARP spoofing,0.9653
+CIC-IIoT-2025,tactic bank (knee),Dictionary brute force,1.0
+CIC-IIoT-2025,tactic bank (knee),HTTP flood,0.9164
+CIC-IIoT-2025,tactic bank (knee),Host discovery,0.9634
+CIC-IIoT-2025,tactic bank (knee),ICMP flood,0.9975
+CIC-IIoT-2025,tactic bank (knee),ICMP fragmentation flood,0.995
+CIC-IIoT-2025,tactic bank (knee),OS scan,1.0
+CIC-IIoT-2025,tactic bank (knee),PSH-ACK flood,0.9987
+CIC-IIoT-2025,tactic bank (knee),Port scan,1.0
+CIC-IIoT-2025,tactic bank (knee),RST-FIN flood,1.0
+CIC-IIoT-2025,tactic bank (knee),SQL injection,0.9903
+CIC-IIoT-2025,tactic bank (knee),SYN flood,0.9978
+CIC-IIoT-2025,tactic bank (knee),Slowloris,0.9683
+CIC-IIoT-2025,tactic bank (knee),SynonymousIP flood,0.9924
+CIC-IIoT-2025,tactic bank (knee),TCP flood,1.0
+CIC-IIoT-2025,tactic bank (knee),UDP flood,1.0
+CIC-IIoT-2025,tactic bank (knee),UDP fragmentation flood,1.0
+CIC-IIoT-2025,tactic bank (knee),Vulnerability scan,1.0
+CIC-IIoT-2025,technique bank (knee),ACK fragmentation flood,0.9962
+CIC-IIoT-2025,technique bank (knee),ARP spoofing,0.9865
+CIC-IIoT-2025,technique bank (knee),Dictionary brute force,0.9953
+CIC-IIoT-2025,technique bank (knee),HTTP flood,0.9713
+CIC-IIoT-2025,technique bank (knee),Host discovery,0.9945
+CIC-IIoT-2025,technique bank (knee),ICMP flood,1.0
+CIC-IIoT-2025,technique bank (knee),ICMP fragmentation flood,1.0
+CIC-IIoT-2025,technique bank (knee),OS scan,1.0
+CIC-IIoT-2025,technique bank (knee),PSH-ACK flood,0.9987
+CIC-IIoT-2025,technique bank (knee),Port scan,1.0
+CIC-IIoT-2025,technique bank (knee),RST-FIN flood,1.0
+CIC-IIoT-2025,technique bank (knee),SQL injection,0.9885
+CIC-IIoT-2025,technique bank (knee),SYN flood,0.9978
+CIC-IIoT-2025,technique bank (knee),Slowloris,0.9911
+CIC-IIoT-2025,technique bank (knee),SynonymousIP flood,0.9985
+CIC-IIoT-2025,technique bank (knee),TCP flood,1.0
+CIC-IIoT-2025,technique bank (knee),UDP flood,0.995
+CIC-IIoT-2025,technique bank (knee),UDP fragmentation flood,0.9975
+CIC-IIoT-2025,technique bank (knee),Vulnerability scan,1.0
+CIC-IIoT-2025,technique bank (ceiling),ACK fragmentation flood,0.9962
+CIC-IIoT-2025,technique bank (ceiling),ARP spoofing,0.9981
+CIC-IIoT-2025,technique bank (ceiling),Dictionary brute force,0.776
+CIC-IIoT-2025,technique bank (ceiling),HTTP flood,0.9252
+CIC-IIoT-2025,technique bank (ceiling),Host discovery,0.997
+CIC-IIoT-2025,technique bank (ceiling),ICMP flood,0.9925
+CIC-IIoT-2025,technique bank (ceiling),ICMP fragmentation flood,1.0
+CIC-IIoT-2025,technique bank (ceiling),OS scan,1.0
+CIC-IIoT-2025,technique bank (ceiling),PSH-ACK flood,0.9987
+CIC-IIoT-2025,technique bank (ceiling),Port scan,1.0
+CIC-IIoT-2025,technique bank (ceiling),RST-FIN flood,1.0
+CIC-IIoT-2025,technique bank (ceiling),SQL injection,0.9994
+CIC-IIoT-2025,technique bank (ceiling),SYN flood,0.9978
+CIC-IIoT-2025,technique bank (ceiling),Slowloris,0.9911
+CIC-IIoT-2025,technique bank (ceiling),SynonymousIP flood,0.9985
+CIC-IIoT-2025,technique bank (ceiling),TCP flood,1.0
+CIC-IIoT-2025,technique bank (ceiling),UDP flood,1.0
+CIC-IIoT-2025,technique bank (ceiling),UDP fragmentation flood,0.9975
+CIC-IIoT-2025,technique bank (ceiling),Vulnerability scan,1.0
+CIC-IIoT-2025,one multi-class model (knee),ACK fragmentation flood,0.9962
+CIC-IIoT-2025,one multi-class model (knee),ARP spoofing,0.9576
+CIC-IIoT-2025,one multi-class model (knee),Dictionary brute force,0.8775
+CIC-IIoT-2025,one multi-class model (knee),HTTP flood,0.9086
+CIC-IIoT-2025,one multi-class model (knee),Host discovery,0.6003
+CIC-IIoT-2025,one multi-class model (knee),ICMP flood,1.0
+CIC-IIoT-2025,one multi-class model (knee),ICMP fragmentation flood,0.9875
+CIC-IIoT-2025,one multi-class model (knee),OS scan,0.9376
+CIC-IIoT-2025,one multi-class model (knee),PSH-ACK flood,0.9974
+CIC-IIoT-2025,one multi-class model (knee),Port scan,0.9904
+CIC-IIoT-2025,one multi-class model (knee),RST-FIN flood,1.0
+CIC-IIoT-2025,one multi-class model (knee),SQL injection,0.986
+CIC-IIoT-2025,one multi-class model (knee),SYN flood,0.9588
+CIC-IIoT-2025,one multi-class model (knee),Slowloris,0.9797
+CIC-IIoT-2025,one multi-class model (knee),SynonymousIP flood,0.6869
+CIC-IIoT-2025,one multi-class model (knee),TCP flood,1.0
+CIC-IIoT-2025,one multi-class model (knee),UDP flood,1.0
+CIC-IIoT-2025,one multi-class model (knee),UDP fragmentation flood,0.9874
+CIC-IIoT-2025,one multi-class model (knee),Vulnerability scan,1.0
+CICIoMT2024,one attack detector (knee),ICMP flood,0.917
+CICIoMT2024,one attack detector (knee),OS scan,0.9968
+CICIoMT2024,one attack detector (knee),Port scan,0.9967
+CICIoMT2024,one attack detector (knee),SYN flood,1.0
+CICIoMT2024,one attack detector (knee),TCP flood,1.0
+CICIoMT2024,one attack detector (knee),UDP flood,0.996
+CICIoMT2024,one attack detector (knee),Vulnerability scan,0.991
+CICIoMT2024,one attack detector (ceiling),ICMP flood,1.0
+CICIoMT2024,one attack detector (ceiling),OS scan,0.9984
+CICIoMT2024,one attack detector (ceiling),Port scan,0.9995
+CICIoMT2024,one attack detector (ceiling),SYN flood,1.0
+CICIoMT2024,one attack detector (ceiling),TCP flood,1.0
+CICIoMT2024,one attack detector (ceiling),UDP flood,1.0
+CICIoMT2024,one attack detector (ceiling),Vulnerability scan,0.9984
+CICIoMT2024,tactic bank (knee),ICMP flood,0.796
+CICIoMT2024,tactic bank (knee),OS scan,0.9976
+CICIoMT2024,tactic bank (knee),Port scan,0.9972
+CICIoMT2024,tactic bank (knee),SYN flood,1.0
+CICIoMT2024,tactic bank (knee),TCP flood,0.9987
+CICIoMT2024,tactic bank (knee),UDP flood,0.999
+CICIoMT2024,tactic bank (knee),Vulnerability scan,0.9926
+CICIoMT2024,technique bank (knee),ICMP flood,0.977
+CICIoMT2024,technique bank (knee),OS scan,0.9976
+CICIoMT2024,technique bank (knee),Port scan,0.9972
+CICIoMT2024,technique bank (knee),SYN flood,1.0
+CICIoMT2024,technique bank (knee),TCP flood,0.992
+CICIoMT2024,technique bank (knee),UDP flood,0.999
+CICIoMT2024,technique bank (knee),Vulnerability scan,0.9992
+CICIoMT2024,technique bank (ceiling),ICMP flood,0.996
+CICIoMT2024,technique bank (ceiling),OS scan,0.9976
+CICIoMT2024,technique bank (ceiling),Port scan,0.9995
+CICIoMT2024,technique bank (ceiling),SYN flood,1.0
+CICIoMT2024,technique bank (ceiling),TCP flood,1.0
+CICIoMT2024,technique bank (ceiling),UDP flood,0.999
+CICIoMT2024,technique bank (ceiling),Vulnerability scan,0.9951
+CICIoMT2024,one multi-class model (knee),ICMP flood,0.985
+CICIoMT2024,one multi-class model (knee),OS scan,0.9959
+CICIoMT2024,one multi-class model (knee),Port scan,0.9967
+CICIoMT2024,one multi-class model (knee),SYN flood,0.9988
+CICIoMT2024,one multi-class model (knee),TCP flood,1.0
+CICIoMT2024,one multi-class model (knee),UDP flood,0.999
+CICIoMT2024,one multi-class model (knee),Vulnerability scan,0.991

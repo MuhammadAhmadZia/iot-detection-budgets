@@ -1,0 +1,271 @@
+dataset,level,technique,model,split_nodes,features_used,history_features_used,state_tables,state_list,description,top_feature_tool_constant
+CICIoT2023,L0 record,ACK fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L0 record,ACK fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; svc [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L0 record,ARP spoofing,knee,4731,94,0,0,,"94 features; most used: init_win_fwd [L0] (447), init_win_bwd [L0] (205), ttl_std [L0] (183)",False
+CICIoT2023,L0 record,ARP spoofing,ceiling,6344,96,0,0,,id_arp_unsolicited_tol [L0] 0.24; init_win_fwd [L0] 0.10; ttl_std [L0] 0.07,False
+CICIoT2023,L0 record,Dictionary brute force,knee,100,12,0,0,,"12 features; most used: svc [L0] (79), ttl_std [L0] (7), init_win_bwd [L0] (4)",False
+CICIoT2023,L0 record,Dictionary brute force,ceiling,200,14,0,0,,svc [L0] 0.36; bwd_fwd_pkt_ratio [L0] 0.19; iat_bwd_mean [L0] 0.08,False
+CICIoT2023,L0 record,HTTP flood,knee,1012,62,0,0,,"62 features; most used: init_win_fwd [L0] (136), hdr_len_mean [L0] (132), svc [L0] (90)",False
+CICIoT2023,L0 record,HTTP flood,ceiling,5381,78,0,0,,svc [L0] 0.52; hdr_len_mean [L0] 0.11; init_win_fwd [L0] 0.09,False
+CICIoT2023,L0 record,Host discovery,knee,14,7,0,0,,"7 features; most used: init_win_fwd [L0] (3), syn_fwd [L0] (2), rst_bwd [L0] (2)",False
+CICIoT2023,L0 record,Host discovery,ceiling,1473,46,0,0,,init_win_fwd [L0] 0.35; syn_fwd [L0] 0.32; bytes_fwd [L0] 0.11,False
+CICIoT2023,L0 record,ICMP flood,knee,1,1,0,0,,icmp_echo_req [L0] <= 129,False
+CICIoT2023,L0 record,ICMP flood,ceiling,1,1,0,0,,icmp_echo_req [L0] 1.00; svc [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L0 record,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L0 record,ICMP fragmentation flood,ceiling,150,21,0,0,,frag_share [L0] 0.93; len_min* [L0] 0.06; proto [L0] 0.01,True
+CICIoT2023,L0 record,OS scan,knee,26,16,0,0,,"16 features; most used: svc [L0] (5), df_share [L0] (4), hdr_len_mean [L0] (3)",False
+CICIoT2023,L0 record,OS scan,ceiling,2620,55,0,0,,rst_bwd [L0] 0.56; svc [L0] 0.17; hdr_len_mean [L0] 0.12,False
+CICIoT2023,L0 record,PSH-ACK flood,knee,12,9,0,0,,"9 features; most used: svc [L0] (2), first_payload_entropy [L0] (2), bytes_fwd [L0] (2)",False
+CICIoT2023,L0 record,PSH-ACK flood,ceiling,12,9,0,0,,first_payload_entropy [L0] 0.87; psh_cnt [L0] 0.05; ack_cnt [L0] 0.04,False
+CICIoT2023,L0 record,Port scan,knee,21,10,0,0,,"10 features; most used: svc [L0] (4), rst_bwd [L0] (3), syn_fwd [L0] (3)",False
+CICIoT2023,L0 record,Port scan,ceiling,105,13,0,0,,rst_bwd [L0] 0.68; svc [L0] 0.18; init_win_fwd [L0] 0.10,False
+CICIoT2023,L0 record,RST-FIN flood,knee,6,5,0,0,,"5 features; most used: svc [L0] (2), rst_fwd [L0] (1), duration [L0] (1)",False
+CICIoT2023,L0 record,RST-FIN flood,ceiling,6,5,0,0,,rst_fwd [L0] 0.71; df_share [L0] 0.26; ack_cnt [L0] 0.03,False
+CICIoT2023,L0 record,SQL injection,knee,200,28,0,0,,"28 features; most used: init_win_bwd [L0] (35), svc [L0] (24), first_payload_fwd* [L0] (20)",False
+CICIoT2023,L0 record,SQL injection,ceiling,682,56,0,0,,http_sql [L0] 0.67; init_win_bwd [L0] 0.10; app_http_hdr_lines [L0] 0.08,False
+CICIoT2023,L0 record,SYN flood,knee,110,22,0,0,,"22 features; most used: svc [L0] (26), init_win_bwd [L0] (17), len_min* [L0] (8)",False
+CICIoT2023,L0 record,SYN flood,ceiling,5483,61,0,0,,hdr_len_mean [L0] 0.63; syn_fwd [L0] 0.17; init_win_fwd [L0] 0.15,False
+CICIoT2023,L0 record,Slowloris,knee,665,50,0,0,,"50 features; most used: init_win_fwd [L0] (156), init_win_bwd [L0] (84), svc [L0] (64)",False
+CICIoT2023,L0 record,Slowloris,ceiling,5564,79,0,0,,len_fwd_mean* [L0] 0.32; first_payload_fwd* [L0] 0.27; svc [L0] 0.13,False
+CICIoT2023,L0 record,SynonymousIP flood,knee,4,3,0,0,,"3 features; most used: init_win_fwd [L0] (2), svc [L0] (1), duration [L0] (1)",False
+CICIoT2023,L0 record,SynonymousIP flood,ceiling,4,3,0,0,,init_win_fwd [L0] 0.69; svc [L0] 0.31; duration [L0] 0.00,False
+CICIoT2023,L0 record,TCP flood,knee,1,1,0,0,,null_cnt [L0] <= 1e-35,False
+CICIoT2023,L0 record,TCP flood,ceiling,10,7,0,0,,null_cnt [L0] 1.00; iat_fwd_std [L0] 0.00; hdr_len_mean [L0] 0.00,False
+CICIoT2023,L0 record,UDP flood,knee,19,17,0,0,,"17 features; most used: duration [L0] (3), payload_entropy_fwd_mean [L0] (1), payload_fwd [L0] (1)",False
+CICIoT2023,L0 record,UDP flood,ceiling,472,29,0,0,,payload_entropy_fwd_mean [L0] 0.51; svc [L0] 0.11; first_payload_entropy [L0] 0.10,False
+CICIoT2023,L0 record,UDP fragmentation flood,knee,23,15,0,0,,"15 features; most used: iat_mean [L0] (4), iat_std [L0] (3), svc [L0] (3)",False
+CICIoT2023,L0 record,UDP fragmentation flood,ceiling,23,15,0,0,,frag_share [L0] 0.79; icmp_code_max [L0] 0.09; payload_bwd_mean [L0] 0.08,False
+CICIoT2023,L0 record,Vulnerability scan,knee,152,43,0,0,,"43 features; most used: svc [L0] (21), init_win_fwd [L0] (11), duration [L0] (9)",False
+CICIoT2023,L0 record,Vulnerability scan,ceiling,1203,69,0,0,,rst_bwd [L0] 0.39; svc [L0] 0.13; init_win_fwd [L0] 0.13,False
+CIC-IIoT-2025,L0 record,ACK fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CIC-IIoT-2025,L0 record,ACK fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; svc [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L0 record,ARP spoofing,knee,20,17,0,0,,"17 features; most used: pkts_fwd [L0] (2), id_fwd_src_macs [L0] (2), bytes_fwd [L0] (2)",False
+CIC-IIoT-2025,L0 record,ARP spoofing,ceiling,45,28,0,0,,tcp_dup_ack_bwd [L0] 0.58; payload_entropy_fwd_min [L0] 0.11; id_arp_unsolicited_tol [L0] 0.09,False
+CIC-IIoT-2025,L0 record,Dictionary brute force,knee,349,38,0,0,,"38 features; most used: svc [L0] (94), hdr_len_mean [L0] (38), ttl_std [L0] (37)",False
+CIC-IIoT-2025,L0 record,Dictionary brute force,ceiling,1384,59,0,0,,svc [L0] 0.30; hdr_len_mean [L0] 0.14; ttl_std [L0] 0.12,False
+CIC-IIoT-2025,L0 record,HTTP flood,knee,212,44,0,0,,"44 features; most used: svc [L0] (31), bwd_fwd_pkt_ratio [L0] (13), http_uri_entropy [L0] (10)",False
+CIC-IIoT-2025,L0 record,HTTP flood,ceiling,7050,76,0,0,,http_uri_entropy [L0] 0.28; hdr_len_mean [L0] 0.22; init_win_fwd [L0] 0.10,False
+CIC-IIoT-2025,L0 record,Host discovery,knee,31,21,0,0,,"21 features; most used: svc [L0] (6), proto [L0] (3), bytes_bwd [L0] (2)",False
+CIC-IIoT-2025,L0 record,Host discovery,ceiling,110,35,0,0,,dns_qtype* [L0] 0.28; pkts_fwd [L0] 0.20; init_win_fwd [L0] 0.11,False
+CIC-IIoT-2025,L0 record,ICMP flood,knee,6,6,0,0,,"6 features; most used: pkts [L0] (1), icmp_echo_rep [L0] (1), icmp_code_max [L0] (1)",False
+CIC-IIoT-2025,L0 record,ICMP flood,ceiling,100,10,0,0,,pkts [L0] 0.50; icmp_code_max [L0] 0.19; iat_fwd_std [L0] 0.10,False
+CIC-IIoT-2025,L0 record,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1,False
+CIC-IIoT-2025,L0 record,ICMP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; svc [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L0 record,OS scan,knee,66,30,0,0,,"30 features; most used: svc [L0] (10), rst_bwd [L0] (4), df_share [L0] (4)",False
+CIC-IIoT-2025,L0 record,OS scan,ceiling,991,46,0,0,,init_win_fwd [L0] 0.52; svc [L0] 0.08; rst_bwd [L0] 0.08,False
+CIC-IIoT-2025,L0 record,PSH-ACK flood,knee,15,10,0,0,,"10 features; most used: svc [L0] (4), proto [L0] (3), bytes_fwd [L0] (1)",False
+CIC-IIoT-2025,L0 record,PSH-ACK flood,ceiling,339,41,0,0,,psh_cnt [L0] 0.82; bytes_fwd [L0] 0.10; zero_payload_share [L0] 0.04,False
+CIC-IIoT-2025,L0 record,Port scan,knee,27,16,0,0,,"16 features; most used: svc [L0] (6), duration [L0] (4), pkts [L0] (2)",False
+CIC-IIoT-2025,L0 record,Port scan,ceiling,417,39,0,0,,rst_bwd [L0] 0.53; ttl_std [L0] 0.34; bytes_fwd [L0] 0.07,False
+CIC-IIoT-2025,L0 record,RST-FIN flood,knee,5,5,0,0,,"5 features; most used: rst_fwd [L0] (1), proto [L0] (1), duration [L0] (1)",False
+CIC-IIoT-2025,L0 record,RST-FIN flood,ceiling,5,5,0,0,,rst_fwd [L0] 0.63; fin_cnt [L0] 0.32; pkts [L0] 0.05,False
+CIC-IIoT-2025,L0 record,SQL injection,knee,18,11,0,0,,"11 features; most used: http_uri_len_max [L0] (4), payload_bwd_max [L0] (3), hdr_len_mean [L0] (3)",False
+CIC-IIoT-2025,L0 record,SQL injection,ceiling,150,14,0,0,,http_uri_len_max [L0] 0.68; payload_bwd_max [L0] 0.08; hdr_len_mean [L0] 0.07,False
+CIC-IIoT-2025,L0 record,SYN flood,knee,7,7,0,0,,"7 features; most used: syn_fwd [L0] (1), synack_bwd [L0] (1), pkts_fwd [L0] (1)",False
+CIC-IIoT-2025,L0 record,SYN flood,ceiling,1019,38,0,0,,hdr_len_mean [L0] 0.57; syn_fwd [L0] 0.34; init_win_fwd [L0] 0.06,False
+CIC-IIoT-2025,L0 record,Slowloris,knee,19,16,0,0,,"16 features; most used: duration [L0] (2), iat_mean [L0] (2), iat_bwd_max [L0] (2)",False
+CIC-IIoT-2025,L0 record,Slowloris,ceiling,347,37,0,0,,payload_entropy_fwd_min [L0] 0.23; app_http_incomplete [L0] 0.23; ttl_std [L0] 0.18,False
+CIC-IIoT-2025,L0 record,SynonymousIP flood,knee,12,7,0,0,,"7 features; most used: syn_fwd [L0] (3), synack_bwd [L0] (2), init_win_fwd [L0] (2)",False
+CIC-IIoT-2025,L0 record,SynonymousIP flood,ceiling,302,22,0,0,,init_win_fwd [L0] 0.58; syn_fwd [L0] 0.35; hdr_len_mean [L0] 0.05,False
+CIC-IIoT-2025,L0 record,TCP flood,knee,7,6,0,0,,"6 features; most used: svc [L0] (2), null_cnt [L0] (1), pkts_fwd [L0] (1)",False
+CIC-IIoT-2025,L0 record,TCP flood,ceiling,97,22,0,0,,null_cnt [L0] 0.96; bytes_fwd [L0] 0.03; svc [L0] 0.01,False
+CIC-IIoT-2025,L0 record,UDP flood,knee,2,2,0,0,,payload_entropy_fwd_mean [L0] <= 1.066; iat_fwd_max [L0] <= 0.0007334,False
+CIC-IIoT-2025,L0 record,UDP flood,ceiling,150,17,0,0,,payload_entropy_fwd_mean [L0] 0.63; iat_fwd_max [L0] 0.15; pkts [L0] 0.10,False
+CIC-IIoT-2025,L0 record,UDP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CIC-IIoT-2025,L0 record,UDP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; svc [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L0 record,Vulnerability scan,knee,461,60,0,0,,"60 features; most used: init_win_bwd [L0] (65), hdr_len_mean [L0] (39), svc [L0] (37)",False
+CIC-IIoT-2025,L0 record,Vulnerability scan,ceiling,995,65,0,0,,app_tls_alert [L0] 0.18; payload_fwd [L0] 0.12; http_uri_entropy [L0] 0.11,False
+CICIoMT2024,L0 record,ICMP flood,knee,1,1,0,0,,icmp_echo_req [L0] <= 720.5,False
+CICIoMT2024,L0 record,ICMP flood,ceiling,8,6,0,0,,icmp_echo_req [L0] 0.99; icmp_echo_rep [L0] 0.01; pkts_bwd [L0] 0.00,False
+CICIoMT2024,L0 record,OS scan,knee,14,11,0,0,,"11 features; most used: ttl_change_fwd [L0] (2), svc [L0] (2), init_win_fwd [L0] (2)",False
+CICIoMT2024,L0 record,OS scan,ceiling,650,40,0,0,,init_win_fwd [L0] 0.29; rst_bwd [L0] 0.29; iat_min [L0] 0.14,False
+CICIoMT2024,L0 record,Port scan,knee,7,6,0,0,,"6 features; most used: init_win_fwd [L0] (2), rst_bwd [L0] (1), arp_rep [L0] (1)",False
+CICIoMT2024,L0 record,Port scan,ceiling,7,6,0,0,,rst_bwd [L0] 0.55; init_win_fwd [L0] 0.30; iat_min [L0] 0.14,False
+CICIoMT2024,L0 record,SYN flood,knee,16,10,0,0,,"10 features; most used: svc [L0] (5), init_win_fwd [L0] (3), rst_fwd [L0] (1)",False
+CICIoMT2024,L0 record,SYN flood,ceiling,38,18,0,0,,init_win_fwd [L0] 0.51; rst_fwd [L0] 0.13; len_max* [L0] 0.11,False
+CICIoMT2024,L0 record,TCP flood,knee,18,11,0,0,,"11 features; most used: svc [L0] (6), iat_max [L0] (2), bytes_bwd [L0] (2)",False
+CICIoMT2024,L0 record,TCP flood,ceiling,18,11,0,0,,null_cnt [L0] 0.93; bytes_bwd [L0] 0.04; iat_max [L0] 0.03,False
+CICIoMT2024,L0 record,UDP flood,knee,7,7,0,0,,"7 features; most used: payload_repeat_share_fwd* [L0] (1), icmp_unreach [L0] (1), payload_fwd_max* [L0] (1)",True
+CICIoMT2024,L0 record,UDP flood,ceiling,24,15,0,0,,payload_repeat_share_fwd* [L0] 0.92; icmp_unreach [L0] 0.04; iat_mean [L0] 0.03,False
+CICIoMT2024,L0 record,Vulnerability scan,knee,47,19,0,0,,"19 features; most used: svc [L0] (10), init_win_fwd [L0] (6), duration [L0] (6)",False
+CICIoMT2024,L0 record,Vulnerability scan,ceiling,673,40,0,0,,ttl_std [L0] 0.36; init_win_fwd [L0] 0.34; syn_fwd [L0] 0.07,False
+CICIoT2023,L1 flow+1s,ACK fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L1 flow+1s,ACK fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L1 flow+1s,ARP spoofing,knee,1298,90,30,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state","90 features; most used: ctx_src_pkts_s [L1] (73), id_src_ipmac_mismatch_share [L1] (72), ctx_dst_pkts_s [L1] (57)",False
+CICIoT2023,L1 flow+1s,ARP spoofing,ceiling,5972,108,33,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",id_dst_ipmac_mismatch_share [L1] 0.53; id_arp_conflict [L1] 0.12; id_arp_unsolicited_tol [L0] 0.08,False
+CICIoT2023,L1 flow+1s,Dictionary brute force,knee,70,11,4,1,per-flow state,"11 features; most used: svc [L0] (51), handshake [L1] (5), flow_pkts_bwd_cum [L1] (3)",False
+CICIoT2023,L1 flow+1s,Dictionary brute force,ceiling,150,11,4,1,per-flow state,svc [L0] 0.30; handshake [L1] 0.21; bwd_fwd_pkt_ratio [L0] 0.19,False
+CICIoT2023,L1 flow+1s,HTTP flood,knee,50,9,6,4,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","9 features; most used: svc [L0] (15), df_share [L0] (8), ctx_src_flows_s [L1] (8)",False
+CICIoT2023,L1 flow+1s,HTTP flood,ceiling,1384,69,28,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",svc [L0] 0.29; ctx_src_flows_s [L1] 0.20; hdr_len_mean [L0] 0.13,False
+CICIoT2023,L1 flow+1s,Host discovery,knee,35,11,7,4,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s","11 features; most used: ctx_src_syn_share [L1] (6), ctx_dst_n_src [L1] (5), ctx_dst_flows_s [L1] (5)",False
+CICIoT2023,L1 flow+1s,Host discovery,ceiling,3424,74,31,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",ctx_src_syn_share [L1] 0.52; ctx_src_n_dst [L1] 0.20; hh_dst_sync_senders_s [L1] 0.10,False
+CICIoT2023,L1 flow+1s,ICMP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] <= 30,False
+CICIoT2023,L1 flow+1s,ICMP flood,ceiling,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L1 flow+1s,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L1 flow+1s,ICMP fragmentation flood,ceiling,200,27,9,3,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s",frag_share [L0] 0.81; ctx_dst_frag_share [L1] 0.12; len_min* [L0] 0.06,True
+CICIoT2023,L1 flow+1s,OS scan,knee,44,24,14,4,"address identity table, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","24 features; most used: ctx_dst_rst_out_share [L1] (6), svc [L0] (4), ttl_std [L0] (3)",False
+CICIoT2023,L1 flow+1s,OS scan,ceiling,683,50,29,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_rst_out_share [L1] 0.41; ctx_src_n_dport [L1] 0.25; ctx_dst_syn_s [L1] 0.15,False
+CICIoT2023,L1 flow+1s,PSH-ACK flood,knee,2,2,2,2,"per destination host, 1 s; per source host, 1 s",ctx_dst_flows_s [L1] <= 1.334e+04; ctx_src_flows_s [L1] <= 1026,False
+CICIoT2023,L1 flow+1s,PSH-ACK flood,ceiling,50,8,7,4,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_flows_s [L1] 0.91; ctx_src_flows_s [L1] 0.05; ctx_src_pkts_s [L1] 0.02,False
+CICIoT2023,L1 flow+1s,Port scan,knee,7,7,4,2,"per destination host, 1 s; per source host, 1 s","7 features; most used: ctx_src_dport_entropy [L1] (1), ctx_dst_rst_out_share [L1] (1), rst_bwd [L0] (1)",False
+CICIoT2023,L1 flow+1s,Port scan,ceiling,694,48,23,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_dport_entropy [L1] 0.74; ctx_dst_syn_s [L1] 0.17; ctx_src_n_dport [L1] 0.05,False
+CICIoT2023,L1 flow+1s,RST-FIN flood,knee,2,2,1,1,"per destination host, 1 s",ctx_dst_pkts_s [L1] <= 2673; rst_fwd [L0] <= 1e-35,False
+CICIoT2023,L1 flow+1s,RST-FIN flood,ceiling,9,8,6,3,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s",ctx_dst_pkts_s [L1] 0.96; ctx_src_pkts_s [L1] 0.03; ctx_dst_flows_s [L1] 0.01,False
+CICIoT2023,L1 flow+1s,SQL injection,knee,689,73,22,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state","73 features; most used: iat_fwd_max [L0] (39), svc [L0] (32), init_win_bwd [L0] (27)",False
+CICIoT2023,L1 flow+1s,SQL injection,ceiling,1033,81,28,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",http_sql [L0] 0.67; init_win_bwd [L0] 0.09; app_http_hdr_lines [L0] 0.08,False
+CICIoT2023,L1 flow+1s,SYN flood,knee,52,21,11,3,"per destination host, 1 s; per source host, 1 s; per-flow state","21 features; most used: ctx_dst_flows_s [L1] (5), len_min* [L0] (5), ctx_src_flows_s [L1] (5)",False
+CICIoT2023,L1 flow+1s,SYN flood,ceiling,4837,91,32,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",ctx_dst_flows_s [L1] 0.88; ctx_dst_syn_s [L1] 0.06; svc [L0] 0.01,False
+CICIoT2023,L1 flow+1s,Slowloris,knee,350,41,18,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","41 features; most used: ctx_dst_flows_s [L1] (46), svc [L0] (32), hh_dst_sync_senders_s [L1] (31)",False
+CICIoT2023,L1 flow+1s,Slowloris,ceiling,1362,79,30,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",hh_dst_sync_senders_s [L1] 0.60; init_win_fwd [L0] 0.15; ctx_dst_flows_s [L1] 0.06,False
+CICIoT2023,L1 flow+1s,SynonymousIP flood,knee,2,2,2,2,"heavy-hitter sketch per destination, 1 s; per source host, 1 s",hh_dst_sync_senders_s [L1] <= 2.5; ctx_src_flows_s [L1] <= 1061,False
+CICIoT2023,L1 flow+1s,SynonymousIP flood,ceiling,2,2,2,2,"heavy-hitter sketch per destination, 1 s; per source host, 1 s",hh_dst_sync_senders_s [L1] 0.98; ctx_src_flows_s [L1] 0.02; proto [L0] 0.00,False
+CICIoT2023,L1 flow+1s,TCP flood,knee,1,1,0,0,,null_cnt [L0] <= 1e-35,False
+CICIoT2023,L1 flow+1s,TCP flood,ceiling,3,3,2,2,"per destination host, 1 s; per source host, 1 s",null_cnt [L0] 0.88; ctx_dst_flows_s [L1] 0.07; ctx_src_odd_flag_share [L1] 0.06,False
+CICIoT2023,L1 flow+1s,UDP flood,knee,7,6,4,3,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s","6 features; most used: ctx_src_pkts_s [L1] (2), ctx_dst_pkts_s [L1] (1), hh_dst_heavy_senders_s [L1] (1)",False
+CICIoT2023,L1 flow+1s,UDP flood,ceiling,89,15,8,3,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s",ctx_dst_pkts_s [L1] 0.96; ctx_src_pkts_s [L1] 0.03; first_payload_entropy [L0] 0.00,False
+CICIoT2023,L1 flow+1s,UDP fragmentation flood,knee,6,5,1,1,"per destination host, 1 s","5 features; most used: first_payload_entropy [L0] (2), ctx_dst_frag_share [L1] (1), iat_std [L0] (1)",False
+CICIoT2023,L1 flow+1s,UDP fragmentation flood,ceiling,20,11,3,2,"per destination host, 1 s; per-flow state",ctx_dst_frag_share [L1] 0.98; first_payload_entropy [L0] 0.02; payload_entropy_fwd_mean [L0] 0.00,False
+CICIoT2023,L1 flow+1s,Vulnerability scan,knee,209,38,19,4,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","38 features; most used: ctx_src_dport_entropy [L1] (41), ctx_src_syn_share [L1] (27), proto [L0] (13)",False
+CICIoT2023,L1 flow+1s,Vulnerability scan,ceiling,5415,105,34,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",ctx_src_dport_entropy [L1] 0.38; ctx_src_syn_share [L1] 0.23; ctx_src_n_dport [L1] 0.20,False
+CIC-IIoT-2025,L1 flow+1s,ACK fragmentation flood,knee,11,10,3,2,"per destination host, 1 s; per source host, 1 s","10 features; most used: duration [L0] (2), frag_share [L0] (1), rst_fwd [L0] (1)",False
+CIC-IIoT-2025,L1 flow+1s,ACK fragmentation flood,ceiling,50,10,8,3,"per destination host, 1 s; per source host, 1 s; per-flow state",frag_share [L0] 0.83; ctx_dst_frag_share [L1] 0.12; ctx_src_flows_s [L1] 0.01,False
+CIC-IIoT-2025,L1 flow+1s,ARP spoofing,knee,536,68,22,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state","68 features; most used: ctx_dst_pkts_s [L1] (46), id_dst_ipmac_mismatch_share [L1] (40), ctx_src_arp_req_s [L1] (33)",False
+CIC-IIoT-2025,L1 flow+1s,ARP spoofing,ceiling,3172,98,30,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",id_dst_ipmac_mismatch_share [L1] 0.70; id_arp_conflict [L1] 0.11; ctx_dst_pkts_s [L1] 0.07,False
+CIC-IIoT-2025,L1 flow+1s,Dictionary brute force,knee,50,8,3,2,"per destination host, 1 s; per source host, 1 s","8 features; most used: svc [L0] (21), ctx_src_flows_s [L1] (9), ttl_std [L0] (6)",False
+CIC-IIoT-2025,L1 flow+1s,Dictionary brute force,ceiling,1037,69,22,4,"address identity table, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ttl_std [L0] 0.18; svc [L0] 0.16; hdr_len_mean [L0] 0.12,False
+CIC-IIoT-2025,L1 flow+1s,HTTP flood,knee,98,27,13,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","27 features; most used: hdr_len_mean [L0] (17), rst_bwd [L0] (11), ctx_dst_flows_s [L1] (9)",False
+CIC-IIoT-2025,L1 flow+1s,HTTP flood,ceiling,987,58,24,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",http_uri_entropy [L0] 0.24; hdr_len_mean [L0] 0.22; ctx_dst_flows_s [L1] 0.12,False
+CIC-IIoT-2025,L1 flow+1s,Host discovery,knee,463,47,22,4,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","47 features; most used: ctx_src_dport_entropy [L1] (44), ctx_dst_pkts_s [L1] (42), ctx_src_n_dport [L1] (34)",False
+CIC-IIoT-2025,L1 flow+1s,Host discovery,ceiling,7020,92,34,6,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per host pair, 1 s; per source host, 1 s; per-flow state",ctx_src_dport_entropy [L1] 0.60; hh_dst_sync_senders_s [L1] 0.05; arp_rep [L0] 0.05,False
+CIC-IIoT-2025,L1 flow+1s,ICMP flood,knee,6,5,2,2,"per source host, 1 s; per-flow state","5 features; most used: ctx_src_echo_s [L1] (2), bwd_fwd_pkt_ratio [L0] (1), icmp_code_max [L0] (1)",False
+CIC-IIoT-2025,L1 flow+1s,ICMP flood,ceiling,70,10,4,3,"heavy-hitter sketch per destination, 1 s; per source host, 1 s; per-flow state",ctx_src_echo_s [L1] 0.54; icmp_code_max [L0] 0.17; iat_fwd_std [L0] 0.10,False
+CIC-IIoT-2025,L1 flow+1s,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1,False
+CIC-IIoT-2025,L1 flow+1s,ICMP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L1 flow+1s,OS scan,knee,48,16,9,3,"per destination host, 1 s; per source host, 1 s; per-flow state","16 features; most used: ctx_src_dport_entropy [L1] (8), ctx_dst_rst_out_share [L1] (7), init_win_fwd [L0] (4)",False
+CIC-IIoT-2025,L1 flow+1s,OS scan,ceiling,694,52,22,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",init_win_fwd [L0] 0.40; ctx_src_dport_entropy [L1] 0.27; ctx_dst_rst_out_share [L1] 0.13,False
+CIC-IIoT-2025,L1 flow+1s,PSH-ACK flood,knee,6,4,4,2,"per destination host, 1 s; per source host, 1 s","4 features; most used: ctx_src_flows_s [L1] (2), ctx_dst_syn_s [L1] (2), ctx_dst_flows_s [L1] (1)",False
+CIC-IIoT-2025,L1 flow+1s,PSH-ACK flood,ceiling,13,7,6,2,"per destination host, 1 s; per source host, 1 s",ctx_dst_flows_s [L1] 0.61; ctx_dst_syn_s [L1] 0.28; ctx_src_flows_s [L1] 0.10,False
+CIC-IIoT-2025,L1 flow+1s,Port scan,knee,7,7,5,2,"per destination host, 1 s; per source host, 1 s","7 features; most used: ctx_src_dport_entropy [L1] (1), ttl_std [L0] (1), ctx_src_dst_entropy [L1] (1)",False
+CIC-IIoT-2025,L1 flow+1s,Port scan,ceiling,150,14,8,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_dport_entropy [L1] 0.69; id_ttl_dev_share [L1] 0.11; ctx_src_syn_share [L1] 0.09,False
+CIC-IIoT-2025,L1 flow+1s,RST-FIN flood,knee,7,6,3,3,"per destination host, 1 s; per source host, 1 s; per-flow state","6 features; most used: ctx_src_flows_s [L1] (2), ctx_dst_flows_s [L1] (1), proto [L0] (1)",False
+CIC-IIoT-2025,L1 flow+1s,RST-FIN flood,ceiling,7,6,3,3,"per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_flows_s [L1] 0.83; fin_cnt [L0] 0.13; df_share [L0] 0.02,False
+CIC-IIoT-2025,L1 flow+1s,SQL injection,knee,18,10,1,1,"per destination host, 1 s","10 features; most used: http_uri_len_max [L0] (5), payload_bwd_max [L0] (3), hdr_len_mean [L0] (3)",False
+CIC-IIoT-2025,L1 flow+1s,SQL injection,ceiling,200,23,10,3,"per destination host, 1 s; per source host, 1 s; per-flow state",http_uri_len_max [L0] 0.64; ctx_dst_synack_per_syn [L1] 0.14; payload_bwd_max [L0] 0.08,False
+CIC-IIoT-2025,L1 flow+1s,SYN flood,knee,7,6,2,2,"per destination host, 1 s; per source host, 1 s","6 features; most used: ctx_dst_syn_s [L1] (2), pkts [L0] (1), ctx_src_syn_share [L1] (1)",False
+CIC-IIoT-2025,L1 flow+1s,SYN flood,ceiling,7,6,2,2,"per destination host, 1 s; per source host, 1 s",ctx_dst_syn_s [L1] 0.84; syn_fwd [L0] 0.11; ctx_src_syn_share [L1] 0.03,False
+CIC-IIoT-2025,L1 flow+1s,Slowloris,knee,48,20,7,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","20 features; most used: hdr_len_mean [L0] (9), ctx_dst_flows_s [L1] (6), ttl_std [L0] (5)",False
+CIC-IIoT-2025,L1 flow+1s,Slowloris,ceiling,139,28,10,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_flows_s [L1] 0.27; app_http_incomplete [L0] 0.24; ttl_std [L0] 0.14,False
+CIC-IIoT-2025,L1 flow+1s,SynonymousIP flood,knee,5,5,1,1,"per destination host, 1 s","5 features; most used: ctx_dst_syn_s [L1] (1), pkts [L0] (1), pkts_bwd [L0] (1)",False
+CIC-IIoT-2025,L1 flow+1s,SynonymousIP flood,ceiling,21,10,1,1,"per destination host, 1 s",ctx_dst_syn_s [L1] 0.65; syn_fwd [L0] 0.35; hdr_len_mean [L0] 0.00,False
+CIC-IIoT-2025,L1 flow+1s,TCP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_odd_flag_share [L1] <= 0.7321,False
+CIC-IIoT-2025,L1 flow+1s,TCP flood,ceiling,27,13,4,2,"per destination host, 1 s; per source host, 1 s",ctx_src_odd_flag_share [L1] 1.00; ctx_src_pkts_s [L1] 0.00; ctx_dst_flows_s [L1] 0.00,False
+CIC-IIoT-2025,L1 flow+1s,UDP flood,knee,2,2,1,1,"per destination host, 1 s",payload_entropy_fwd_mean [L0] <= 1.066; ctx_dst_pkts_s [L1] <= 3.986e+04,False
+CIC-IIoT-2025,L1 flow+1s,UDP flood,ceiling,50,9,4,3,"per destination host, 1 s; per source host, 1 s; per-flow state",payload_entropy_fwd_mean [L0] 0.64; ctx_dst_pkts_s [L1] 0.25; iat_fwd_max [L0] 0.05,False
+CIC-IIoT-2025,L1 flow+1s,UDP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CIC-IIoT-2025,L1 flow+1s,UDP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L1 flow+1s,Vulnerability scan,knee,686,69,21,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","69 features; most used: ctx_src_dport_entropy [L1] (71), init_win_bwd [L0] (63), ctx_src_dst_entropy [L1] (55)",False
+CIC-IIoT-2025,L1 flow+1s,Vulnerability scan,ceiling,1019,76,22,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",app_tls_alert [L0] 0.18; ctx_src_n_dport [L1] 0.13; http_uri_entropy [L0] 0.12,False
+CICIoMT2024,L1 flow+1s,ICMP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] <= 116.5,False
+CICIoMT2024,L1 flow+1s,ICMP flood,ceiling,20,5,2,2,"per source host, 1 s; per-flow state",icmp_code_max [L0] 0.46; ctx_src_echo_s [L1] 0.41; proto [L0] 0.07,False
+CICIoMT2024,L1 flow+1s,OS scan,knee,7,7,3,2,"per source host, 1 s; per-flow state","7 features; most used: ctx_src_n_dport [L1] (1), rst_bwd [L0] (1), ttl_change_fwd [L0] (1)",False
+CICIoMT2024,L1 flow+1s,OS scan,ceiling,64,30,16,4,"address identity table, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_n_dport [L1] 0.80; ctx_src_pkts_s [L1] 0.16; flow_pkts_bwd_cum [L1] 0.02,False
+CICIoMT2024,L1 flow+1s,Port scan,knee,7,6,4,2,"per destination host, 1 s; per source host, 1 s","6 features; most used: ctx_dst_rst_out_share [L1] (2), ctx_src_n_dport [L1] (1), svc [L0] (1)",False
+CICIoMT2024,L1 flow+1s,Port scan,ceiling,209,28,14,4,"address identity table, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_n_dport [L1] 0.84; ctx_src_syn_share [L1] 0.07; ctx_src_pkts_s [L1] 0.05,False
+CICIoMT2024,L1 flow+1s,SYN flood,knee,4,2,2,2,"per destination host, 1 s; per source host, 1 s","2 features; most used: ctx_src_flows_s [L1] (2), ctx_dst_syn_s [L1] (2)",False
+CICIoMT2024,L1 flow+1s,SYN flood,ceiling,28,16,8,3,"per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_flows_s [L1] 0.81; ctx_dst_syn_s [L1] 0.18; ctx_src_pkts_s [L1] 0.00,False
+CICIoMT2024,L1 flow+1s,TCP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_flows_s [L1] <= 2426,False
+CICIoMT2024,L1 flow+1s,TCP flood,ceiling,11,5,4,3,"per destination host, 1 s; per source host, 1 s; per-flow state",ctx_src_flows_s [L1] 0.99; ctx_src_odd_flag_share [L1] 0.01; ctx_dst_pkts_s [L1] 0.00,False
+CICIoMT2024,L1 flow+1s,UDP flood,knee,5,3,2,2,"per destination host, 1 s; per source host, 1 s","3 features; most used: ctx_src_pkts_s [L1] (3), payload_repeat_share_fwd* [L0] (1), ctx_dst_pkts_s [L1] (1)",False
+CICIoMT2024,L1 flow+1s,UDP flood,ceiling,13,11,2,2,"per source host, 1 s; per-flow state",payload_repeat_share_fwd* [L0] 0.73; ctx_src_pkts_s [L1] 0.20; iat_mean [L0] 0.03,False
+CICIoMT2024,L1 flow+1s,Vulnerability scan,knee,70,17,11,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state","17 features; most used: id_ttl_dev_share [L1] (11), ctx_src_syn_share [L1] (10), init_win_fwd [L0] (9)",False
+CICIoMT2024,L1 flow+1s,Vulnerability scan,ceiling,349,33,19,5,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_rst_out_share [L1] 0.43; ctx_src_syn_share [L1] 0.35; df_share [L0] 0.08,False
+CICIoT2023,L2 +10s,ACK fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L2 +10s,ACK fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L2 +10s,ARP spoofing,knee,2819,115,47,11,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","115 features; most used: id_mac_relay_share_10s [L2] (188), ctx_src_n_dst_10s [L2] (135), ctx_dst_n_src_10s [L2] (121)",False
+CICIoT2023,L2 +10s,ARP spoofing,ceiling,7469,129,53,11,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",id_dst_ipmac_mismatch_share [L1] 0.53; id_arp_conflict [L1] 0.12; id_arp_unsolicited_tol [L0] 0.07,False
+CICIoT2023,L2 +10s,Dictionary brute force,knee,70,13,6,2,"per destination host, 10 s; per-flow state","13 features; most used: svc [L0] (48), handshake [L1] (5), flow_pkts_bwd_cum [L1] (3)",False
+CICIoT2023,L2 +10s,Dictionary brute force,ceiling,150,14,7,3,"per destination host, 10 s; per source host, 10 s; per-flow state",svc [L0] 0.27; handshake [L1] 0.21; bwd_fwd_pkt_ratio [L0] 0.19,False
+CICIoT2023,L2 +10s,HTTP flood,knee,30,11,8,6,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","11 features; most used: svc [L0] (8), ctx_dst_flows_s [L1] (4), ctx_src_pkts_s [L1] (3)",False
+CICIoT2023,L2 +10s,HTTP flood,ceiling,150,16,13,8,"per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_syn_per_port_10s [L2] 0.31; svc [L0] 0.18; ctx_dst_flows_s [L1] 0.09,False
+CICIoT2023,L2 +10s,Host discovery,knee,47,26,18,6,"address identity table, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s","26 features; most used: ctx_src_failed_share_10s [L2] (4), ctx_src_n_dport_10s [L2] (4), duration [L0] (4)",False
+CICIoT2023,L2 +10s,Host discovery,ceiling,2555,75,41,11,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; heavy-hitter sketch per destination, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_ndport_10s [L2] 0.84; ctx_src_failed_share_10s [L2] 0.03; len_max* [L0] 0.03,False
+CICIoT2023,L2 +10s,ICMP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] <= 30,False
+CICIoT2023,L2 +10s,ICMP flood,ceiling,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CICIoT2023,L2 +10s,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CICIoT2023,L2 +10s,ICMP fragmentation flood,ceiling,86,23,5,3,"per destination host, 1 s; per source host, 1 s; per source host, 10 s",frag_share [L0] 0.86; ctx_dst_frag_share [L1] 0.14; len_min* [L0] 0.00,False
+CICIoT2023,L2 +10s,OS scan,knee,1,1,1,1,"per host pair, 10 s",pair_ndport_10s [L2] <= 2.5,False
+CICIoT2023,L2 +10s,OS scan,ceiling,50,8,7,4,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s",pair_ndport_10s [L2] 0.98; pair_rst_share_10s [L2] 0.01; ctx_dst_n_dport_10s [L2] 0.00,False
+CICIoT2023,L2 +10s,PSH-ACK flood,knee,2,2,2,2,"per destination host, 1 s; per source host, 1 s",ctx_dst_flows_s [L1] <= 1.334e+04; ctx_src_flows_s [L1] <= 1026,False
+CICIoT2023,L2 +10s,PSH-ACK flood,ceiling,50,9,8,5,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s; per source host, 10 s; per-flow state",ctx_dst_flows_s [L1] 0.91; ctx_src_flows_s [L1] 0.05; ctx_src_pkts_s [L1] 0.02,False
+CICIoT2023,L2 +10s,Port scan,knee,1,1,1,1,"per host pair, 10 s",pair_ndport_10s [L2] <= 2.5,False
+CICIoT2023,L2 +10s,Port scan,ceiling,287,47,22,7,"address identity table, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_ndport_10s [L2] 1.00; conn_state [L1] 0.00; arp_rep [L0] 0.00,False
+CICIoT2023,L2 +10s,RST-FIN flood,knee,2,2,1,1,"per destination host, 1 s",ctx_dst_pkts_s [L1] <= 2673; rst_fwd [L0] <= 1e-35,False
+CICIoT2023,L2 +10s,RST-FIN flood,ceiling,9,8,6,3,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per source host, 1 s",ctx_dst_pkts_s [L1] 0.96; ctx_src_pkts_s [L1] 0.03; ctx_dst_flows_s [L1] 0.01,False
+CICIoT2023,L2 +10s,SQL injection,knee,472,68,29,8,"address identity table, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","68 features; most used: init_win_bwd [L0] (40), iat_max [L0] (30), pair_synack_share_10s [L2] (28)",False
+CICIoT2023,L2 +10s,SQL injection,ceiling,1022,83,36,9,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",http_sql [L0] 0.68; init_win_bwd [L0] 0.08; app_http_hdr_lines [L0] 0.08,False
+CICIoT2023,L2 +10s,SYN flood,knee,19,16,9,5,"per destination host, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","16 features; most used: svc [L0] (3), bytes_fwd [L0] (2), pair_syn_per_port_10s [L2] (1)",False
+CICIoT2023,L2 +10s,SYN flood,ceiling,628,60,34,9,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_syn_per_port_10s [L2] 0.77; ctx_dst_flows_s [L1] 0.17; svc [L0] 0.02,False
+CICIoT2023,L2 +10s,Slowloris,knee,138,29,21,7,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s","29 features; most used: hh_dst_sync_senders_s [L1] (27), ctx_dst_n_src_10s [L2] (14), ctx_dst_failed_share_10s [L2] (14)",False
+CICIoT2023,L2 +10s,Slowloris,ceiling,1009,77,38,10,"address identity table, 1 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",hh_dst_sync_senders_s [L1] 0.56; init_win_fwd [L0] 0.14; first_payload_fwd* [L0] 0.06,False
+CICIoT2023,L2 +10s,SynonymousIP flood,knee,4,4,3,2,"heavy-hitter sketch per destination, 1 s; per host pair, 10 s","4 features; most used: pair_syn_per_port_10s [L2] (1), hh_dst_sync_senders_s [L1] (1), proto [L0] (1)",False
+CICIoT2023,L2 +10s,SynonymousIP flood,ceiling,7,3,3,3,"address identity table, 10 s; heavy-hitter sketch per destination, 1 s; per host pair, 10 s",pair_syn_per_port_10s [L2] 0.92; hh_dst_sync_senders_s [L1] 0.07; id_mac_relay_share_10s [L2] 0.01,False
+CICIoT2023,L2 +10s,TCP flood,knee,1,1,0,0,,null_cnt [L0] <= 1e-35,False
+CICIoT2023,L2 +10s,TCP flood,ceiling,3,3,2,2,"per destination host, 1 s; per source host, 1 s",null_cnt [L0] 0.88; ctx_dst_flows_s [L1] 0.07; ctx_src_odd_flag_share [L1] 0.06,False
+CICIoT2023,L2 +10s,UDP flood,knee,7,6,4,3,"heavy-hitter sketch per destination, 10 s; per destination host, 1 s; per source host, 1 s","6 features; most used: ctx_src_pkts_s [L1] (2), ctx_dst_pkts_s [L1] (1), hh_dst_heavy_senders_10s [L2] (1)",False
+CICIoT2023,L2 +10s,UDP flood,ceiling,100,12,9,4,"per destination host, 1 s; per destination host, 10 s; per source host, 1 s; per source host, 10 s",ctx_dst_pkts_s [L1] 0.83; ctx_src_pkts_s [L1] 0.14; first_payload_entropy [L0] 0.01,False
+CICIoT2023,L2 +10s,UDP fragmentation flood,knee,6,5,1,1,"per destination host, 1 s","5 features; most used: first_payload_entropy [L0] (2), ctx_dst_frag_share [L1] (1), iat_std [L0] (1)",False
+CICIoT2023,L2 +10s,UDP fragmentation flood,ceiling,20,11,3,2,"per destination host, 1 s; per-flow state",ctx_dst_frag_share [L1] 0.98; first_payload_entropy [L0] 0.02; payload_entropy_fwd_mean [L0] 0.00,False
+CICIoT2023,L2 +10s,Vulnerability scan,knee,390,63,30,9,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","63 features; most used: ctx_src_n_dst_10s [L2] (33), ctx_dst_n_dport_10s [L2] (21), pair_ndport_10s [L2] (18)",False
+CICIoT2023,L2 +10s,Vulnerability scan,ceiling,6917,118,51,12,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; heavy-hitter sketch per destination, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_ndport_10s [L2] 0.80; flow_payload_bwd_cum [L1] 0.04; ctx_dst_pkts_s [L1] 0.02,False
+CIC-IIoT-2025,L2 +10s,ACK fragmentation flood,knee,6,5,1,1,"per source host, 10 s","5 features; most used: ctx_src_n_dport_10s [L2] (2), frag_share [L0] (1), rst_fwd [L0] (1)",False
+CIC-IIoT-2025,L2 +10s,ACK fragmentation flood,ceiling,13,10,4,3,"per destination host, 1 s; per destination host, 10 s; per source host, 10 s",frag_share [L0] 0.95; ctx_src_n_dport_10s [L2] 0.02; ctx_dst_frag_share [L1] 0.02,False
+CIC-IIoT-2025,L2 +10s,ARP spoofing,knee,200,23,16,8,"address identity table, 1 s; address identity table, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per session, 10 s; per source host, 1 s; per source host, 10 s","23 features; most used: id_dst_ipmac_mismatch_share [L1] (36), id_src_ipmac_mismatch_share [L1] (27), id_mac_relay_share_10s [L2] (24)",False
+CIC-IIoT-2025,L2 +10s,ARP spoofing,ceiling,1022,57,26,11,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",id_dst_ipmac_mismatch_share [L1] 0.72; id_arp_conflict [L1] 0.09; id_mac_relay_share_10s [L2] 0.04,False
+CIC-IIoT-2025,L2 +10s,Dictionary brute force,knee,55,31,9,6,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","31 features; most used: pair_rst_share_10s [L2] (7), first_payload_entropy [L0] (6), duration [L0] (4)",False
+CIC-IIoT-2025,L2 +10s,Dictionary brute force,ceiling,490,44,22,7,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",ctx_src_flows_s [L1] 0.31; ttl_std [L0] 0.18; svc [L0] 0.09,False
+CIC-IIoT-2025,L2 +10s,HTTP flood,knee,136,24,13,7,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s","24 features; most used: pair_syn_per_port_10s [L2] (19), ctx_src_pkts_s [L1] (19), ctx_src_failed_share_10s [L2] (19)",False
+CIC-IIoT-2025,L2 +10s,HTTP flood,ceiling,204,31,17,8,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",sess_http_reqs_10s [L2] 0.45; pair_syn_per_port_10s [L2] 0.36; hh_dst_heavy_senders_s [L1] 0.04,False
+CIC-IIoT-2025,L2 +10s,Host discovery,knee,165,36,25,7,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s; per-flow state","36 features; most used: ctx_dst_n_src [L1] (15), ctx_dst_n_dport_10s [L2] (14), ctx_src_n_dport_10s [L2] (12)",False
+CIC-IIoT-2025,L2 +10s,Host discovery,ceiling,1351,66,36,12,"address identity table, 1 s; address identity table, 10 s; heavy-hitter sketch per destination, 1 s; heavy-hitter sketch per destination, 10 s; per destination host, 1 s; per destination host, 10 s; per host pair, 1 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",ctx_src_dport_entropy [L1] 0.36; ctx_src_n_dport_10s [L2] 0.26; ctx_src_failed_share_10s [L2] 0.11,False
+CIC-IIoT-2025,L2 +10s,ICMP flood,knee,6,5,2,2,"per source host, 1 s; per-flow state","5 features; most used: ctx_src_echo_s [L1] (2), bwd_fwd_pkt_ratio [L0] (1), icmp_code_max [L0] (1)",False
+CIC-IIoT-2025,L2 +10s,ICMP flood,ceiling,50,10,5,4,"heavy-hitter sketch per destination, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",ctx_src_echo_s [L1] 0.54; icmp_code_max [L0] 0.16; iat_fwd_std [L0] 0.10,False
+CIC-IIoT-2025,L2 +10s,ICMP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1,False
+CIC-IIoT-2025,L2 +10s,ICMP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L2 +10s,OS scan,knee,7,6,4,2,"per host pair, 10 s; per source host, 1 s","6 features; most used: pair_ndport_10s [L2] (2), ctx_src_n_dst [L1] (1), pair_synack_share_10s [L2] (1)",False
+CIC-IIoT-2025,L2 +10s,OS scan,ceiling,35,16,7,4,"per destination host, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s",pair_ndport_10s [L2] 0.89; ctx_src_arp_req_s [L1] 0.09; ctx_src_n_dst [L1] 0.01,False
+CIC-IIoT-2025,L2 +10s,PSH-ACK flood,knee,6,4,4,3,"per destination host, 1 s; per destination host, 10 s; per source host, 1 s","4 features; most used: ctx_src_flows_s [L1] (2), ctx_dst_syn_s [L1] (2), ctx_dst_flows_s [L1] (1)",False
+CIC-IIoT-2025,L2 +10s,PSH-ACK flood,ceiling,13,6,6,3,"per destination host, 1 s; per destination host, 10 s; per source host, 1 s",ctx_dst_flows_s [L1] 0.61; ctx_dst_syn_s [L1] 0.28; ctx_src_flows_s [L1] 0.10,False
+CIC-IIoT-2025,L2 +10s,Port scan,knee,6,6,3,2,"per host pair, 10 s; per source host, 1 s","6 features; most used: pair_ndport_10s [L2] (1), ttl_std [L0] (1), ctx_src_dst_entropy [L1] (1)",False
+CIC-IIoT-2025,L2 +10s,Port scan,ceiling,12,7,4,2,"per host pair, 10 s; per source host, 1 s",pair_ndport_10s [L2] 0.92; ctx_src_arp_req_s [L1] 0.08; ttl_std [L0] 0.00,False
+CIC-IIoT-2025,L2 +10s,RST-FIN flood,knee,7,6,3,3,"per destination host, 1 s; per source host, 1 s; per-flow state","6 features; most used: ctx_src_flows_s [L1] (2), ctx_dst_flows_s [L1] (1), proto [L0] (1)",False
+CIC-IIoT-2025,L2 +10s,RST-FIN flood,ceiling,7,6,3,3,"per destination host, 1 s; per source host, 1 s; per-flow state",ctx_dst_flows_s [L1] 0.83; fin_cnt [L0] 0.13; df_share [L0] 0.02,False
+CIC-IIoT-2025,L2 +10s,SQL injection,knee,12,8,1,1,"per destination host, 10 s","8 features; most used: http_uri_len_max [L0] (3), payload_bwd_max [L0] (2), hdr_len_mean [L0] (2)",False
+CIC-IIoT-2025,L2 +10s,SQL injection,ceiling,200,30,17,7,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",http_uri_len_max [L0] 0.62; pair_synack_share_10s [L2] 0.09; sess_http_reqs_10s [L2] 0.08,False
+CIC-IIoT-2025,L2 +10s,SYN flood,knee,7,6,3,3,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s","6 features; most used: pair_syn_10s [L2] (2), ctx_dst_syn_s [L1] (1), ctx_dst_n_dport_10s [L2] (1)",False
+CIC-IIoT-2025,L2 +10s,SYN flood,ceiling,13,9,5,3,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s",ctx_dst_syn_s [L1] 0.69; pair_syn_10s [L2] 0.19; syn_fwd [L0] 0.10,False
+CIC-IIoT-2025,L2 +10s,Slowloris,knee,19,13,6,5,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 10 s","13 features; most used: ctx_dst_flows_s [L1] (3), ttl_std [L0] (2), sess_http_reqs_10s [L2] (2)",False
+CIC-IIoT-2025,L2 +10s,Slowloris,ceiling,346,48,21,8,"heavy-hitter sketch per destination, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",ctx_dst_flows_s [L1] 0.26; app_http_incomplete [L0] 0.22; ttl_std [L0] 0.16,False
+CIC-IIoT-2025,L2 +10s,SynonymousIP flood,knee,6,5,1,1,"per host pair, 10 s","5 features; most used: duration [L0] (2), pair_syn_10s [L2] (1), proto [L0] (1)",False
+CIC-IIoT-2025,L2 +10s,SynonymousIP flood,ceiling,12,7,1,1,"per host pair, 10 s",pair_syn_10s [L2] 0.65; syn_fwd [L0] 0.35; len_std* [L0] 0.00,False
+CIC-IIoT-2025,L2 +10s,TCP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_odd_flag_share [L1] <= 0.7321,False
+CIC-IIoT-2025,L2 +10s,TCP flood,ceiling,16,10,4,3,"per destination host, 1 s; per source host, 1 s; per source host, 10 s",ctx_src_odd_flag_share [L1] 1.00; ctx_src_pkts_s [L1] 0.00; ctx_dst_flows_s [L1] 0.00,False
+CIC-IIoT-2025,L2 +10s,UDP flood,knee,2,2,1,1,"per destination host, 1 s",payload_entropy_fwd_mean [L0] <= 1.066; ctx_dst_pkts_s [L1] <= 3.986e+04,False
+CIC-IIoT-2025,L2 +10s,UDP flood,ceiling,50,10,6,5,"per destination host, 1 s; per destination host, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",payload_entropy_fwd_mean [L0] 0.64; ctx_dst_pkts_s [L1] 0.25; iat_fwd_max [L0] 0.05,False
+CIC-IIoT-2025,L2 +10s,UDP fragmentation flood,knee,1,1,0,0,,frag_share [L0] <= 1e-35,False
+CIC-IIoT-2025,L2 +10s,UDP fragmentation flood,ceiling,1,1,0,0,,frag_share [L0] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CIC-IIoT-2025,L2 +10s,Vulnerability scan,knee,46,22,10,6,"address identity table, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s; per-flow state","22 features; most used: pair_syn_per_port_10s [L2] (7), app_http_hdr_lines [L0] (5), iat_fwd_std [L0] (5)",False
+CIC-IIoT-2025,L2 +10s,Vulnerability scan,ceiling,1188,84,38,8,"address identity table, 1 s; per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per session, 10 s; per source host, 1 s; per source host, 10 s; per-flow state",pair_ndport_10s [L2] 0.61; ctx_src_n_dst [L1] 0.33; pair_syn_per_port_10s [L2] 0.02,False
+CICIoMT2024,L2 +10s,ICMP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_echo_s [L1] <= 116.5,False
+CICIoMT2024,L2 +10s,ICMP flood,ceiling,20,5,2,2,"per source host, 1 s; per-flow state",icmp_code_max [L0] 0.46; ctx_src_echo_s [L1] 0.41; proto [L0] 0.07,False
+CICIoMT2024,L2 +10s,OS scan,knee,7,7,5,4,"address identity table, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s","7 features; most used: pair_ndport_10s [L2] (1), ctx_src_n_dport_10s [L2] (1), ctx_src_flows_s [L1] (1)",False
+CICIoMT2024,L2 +10s,OS scan,ceiling,27,10,6,5,"address identity table, 1 s; per destination host, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s",pair_ndport_10s [L2] 0.92; ctx_src_pkts_s [L1] 0.08; rst_bwd [L0] 0.00,False
+CICIoMT2024,L2 +10s,Port scan,knee,7,7,3,3,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s","7 features; most used: pair_ndport_10s [L2] (1), ctx_dst_rst_out_share [L1] (1), arp_rep [L0] (1)",False
+CICIoMT2024,L2 +10s,Port scan,ceiling,31,17,7,4,"per destination host, 1 s; per destination host, 10 s; per host pair, 10 s; per source host, 1 s",pair_ndport_10s [L2] 0.95; ctx_dst_n_dport_10s [L2] 0.04; ctx_src_pkts_s [L1] 0.01,False
+CICIoMT2024,L2 +10s,SYN flood,knee,1,1,1,1,"per host pair, 10 s",pair_syn_per_port_10s [L2] <= 83.5,False
+CICIoMT2024,L2 +10s,SYN flood,ceiling,1,1,1,1,"per host pair, 10 s",pair_syn_per_port_10s [L2] 1.00; proto [L0] 0.00; duration [L0] 0.00,False
+CICIoMT2024,L2 +10s,TCP flood,knee,1,1,1,1,"per source host, 1 s",ctx_src_flows_s [L1] <= 2426,False
+CICIoMT2024,L2 +10s,TCP flood,ceiling,5,4,3,2,"per destination host, 10 s; per source host, 1 s",ctx_src_flows_s [L1] 0.99; ctx_src_odd_flag_share [L1] 0.01; ctx_dst_n_dport_10s [L2] 0.00,False
+CICIoMT2024,L2 +10s,UDP flood,knee,5,3,2,2,"per destination host, 1 s; per source host, 1 s","3 features; most used: ctx_src_pkts_s [L1] (3), payload_repeat_share_fwd* [L0] (1), ctx_dst_pkts_s [L1] (1)",False
+CICIoMT2024,L2 +10s,UDP flood,ceiling,13,11,2,2,"per source host, 1 s; per-flow state",payload_repeat_share_fwd* [L0] 0.73; ctx_src_pkts_s [L1] 0.20; iat_mean [L0] 0.03,False
+CICIoMT2024,L2 +10s,Vulnerability scan,knee,7,7,5,4,"address identity table, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s","7 features; most used: pair_ndport_10s [L2] (1), pair_syn_per_port_10s [L2] (1), ctx_src_n_dst_10s [L2] (1)",False
+CICIoMT2024,L2 +10s,Vulnerability scan,ceiling,35,17,10,5,"address identity table, 1 s; per destination host, 1 s; per host pair, 10 s; per source host, 1 s; per source host, 10 s",pair_ndport_10s [L2] 0.70; pair_syn_per_port_10s [L2] 0.21; ctx_src_pkts_s [L1] 0.07,False

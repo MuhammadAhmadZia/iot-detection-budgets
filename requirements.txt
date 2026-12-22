@@ -1,0 +1,8 @@
+# Versions of the run that wrote results/ (the Colab run used lightgbm 4.6.0 and scikit-learn 1.6.1)
+lightgbm==4.7.0
+scikit-learn==1.9.1
+numpy==2.5.3
+pandas==3.0.5
+pyarrow==26.0.1
+matplotlib
+psutil

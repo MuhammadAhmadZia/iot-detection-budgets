@@ -1,0 +1,24 @@
+check,dataset,rule,value,result
+C1 spread,CICIoT2023,largest / smallest technique knee size at L2 >= 10,"2774 (ARP spoofing 2774, ACK fragmentation flood 1)",PASS
+C1 spread,CIC-IIoT-2025,largest / smallest technique knee size at L2 >= 10,"192 (Vulnerability scan 192, ICMP fragmentation flood 1)",PASS
+C1 spread,CICIoMT2024,largest / smallest technique knee size at L2 >= 10,"7 (OS scan 7, ICMP flood 1)",FAIL
+C2 same order,23 vs 25,Spearman of technique knee sizes at L2 >= 0.7 (19 techniques),0.76 (95% bootstrap interval 0.40 to 0.89),PASS
+C3 order at lower levels,23 vs 25,"the same Spearman at L0 and at L1, each >= 0.6",L0 0.63; L1 0.79,PASS
+C4 seed stability,CICIoT2023,">= 75% of detectors: knee size max/min across seeds <= 4, or max - min <= 10",46 of 57,PASS
+C4 seed stability,CIC-IIoT-2025,">= 75% of detectors: knee size max/min across seeds <= 4, or max - min <= 10",51 of 57,PASS
+C4 seed stability,CICIoMT2024,">= 75% of detectors: knee size max/min across seeds <= 4, or max - min <= 10",19 of 21,PASS
+C5 transfer,CICIoT2023 -> CIC-IIoT-2025,techniques whose L2 ceiling model keeps test F1 >= 0.80 on the other dataset (threshold re-tuned) >= half,11 of 19 (with the training dataset's threshold: 7),PASS
+C5 transfer,CIC-IIoT-2025 -> CICIoT2023,techniques whose L2 ceiling model keeps test F1 >= 0.80 on the other dataset (threshold re-tuned) >= half,14 of 19 (with the training dataset's threshold: 10),PASS
+I2 transfer with CICIoMT2024,CICIoT2023 -> CICIoMT2024,reported only: L2 ceiling models with transfer F1 >= 0.80,7 of 7,INFO
+I2 transfer with CICIoMT2024,CICIoMT2024 -> CICIoT2023,reported only: L2 ceiling models with transfer F1 >= 0.80,6 of 7,INFO
+I2 transfer with CICIoMT2024,CIC-IIoT-2025 -> CICIoMT2024,reported only: L2 ceiling models with transfer F1 >= 0.80,6 of 7,INFO
+I2 transfer with CICIoMT2024,CICIoMT2024 -> CIC-IIoT-2025,reported only: L2 ceiling models with transfer F1 >= 0.80,2 of 7,INFO
+C6 history agrees,23 vs 25,Spearman of the F1 gain from history (ceiling F1 L2 - L0) >= 0.5,-0.03,FAIL
+C7 size tracks time,CICIoT2023,"Spearman(split nodes, batch time per row), models with > 20 nodes, >= 0.7",0.79 over 20 models (all models: 0.88; single-row: 0.71),PASS
+C7 size tracks time,CIC-IIoT-2025,"Spearman(split nodes, batch time per row), models with > 20 nodes, >= 0.7",0.89 over 15 models (all models: 0.80; single-row: 0.78),PASS
+C7 size tracks time,CICIoMT2024,"Spearman(split nodes, batch time per row), models with > 20 nodes, >= 0.7",0.50 over 3 models (all models: 0.82; single-row: -0.50),FAIL
+C8 test support,CICIoT2023,every technique has >= 100 attack rows in the test part,smallest: SQL injection 180,PASS
+C8 test support,CIC-IIoT-2025,every technique has >= 100 attack rows in the test part,smallest: Vulnerability scan 139,PASS
+C8 test support,CICIoMT2024,every technique has >= 100 attack rows in the test part,smallest: TCP flood 751,PASS
+C9 three datasets agree,all three,mean pairwise Spearman of knee sizes at L2 on the 7 shared techniques >= 0.7,0.39 (23-25 0.63; 23-MT 0.18; 25-MT 0.37),FAIL
+I1 low ceilings,all,techniques whose L2 ceiling F1 is below 0.90 (reported only),CICIoT2023 Dictionary brute force 0.845; CICIoT2023 SQL injection 0.865; CICIoT2023 Vulnerability scan 0.627,INFO
