@@ -1,5 +1,7 @@
 # Attack-specific model size and energy budgets for IoT intrusion detection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25564813.svg)](https://doi.org/10.5281/zenodo.25564813)
+
 Code, data samples, result tables and energy measurements for the paper
 "Attack-Specific Model Size and Energy Budgets for IoT Intrusion Detection" by Ayesha Rafique,
 Muhammad Ahmad Zia, Habib-ur-Rahman and Syeda Mariam Muzammal.

@@ -3,6 +3,8 @@ message: "If you use this repository, please cite it as below."
 title: "Code, result tables and energy measurements for attack-specific detection budgets"
 type: software
 license: MIT
+version: "1.0"
+doi: 10.5281/zenodo.25564813
 repository-code: "https://github.com/MuhammadAhmadZia/iot-detection-budgets"
 authors:
   - {family-names: Rafique, given-names: Ayesha, affiliation: "The University of Lahore"}
