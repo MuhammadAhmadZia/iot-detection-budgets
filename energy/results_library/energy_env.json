@@ -1,0 +1,24 @@
+{
+  "date_utc": "2026-12-17 13:38 UTC",
+  "cpu": "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz",
+  "logical_cpus": 6,
+  "kernel": "7.0.0-48-generic",
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "lightgbm": "4.7.0",
+  "measurement": "rapl",
+  "rapl_packages": 1,
+  "pinned_core": 5,
+  "governor": "powersave",
+  "running_as_root": true,
+  "settings": {
+    "repeats": 30,
+    "window_s": 0.3,
+    "idle_s": 2.0,
+    "idle_every": 20,
+    "single_row_window_s": 0.3,
+    "seed": 2026,
+    "warmup_s": 5.0
+  },
+  "quick_mode": false
+}

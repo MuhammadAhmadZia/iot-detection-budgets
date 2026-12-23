@@ -1,0 +1,55 @@
+dataset,scheme,models,split_nodes,mode,ns_per_flow,net_uj,net_uj_q25,net_uj_q75
+CIC-IIoT-2025,one attack detector (ceiling),1,7881,"compiled, batch",1435.24,20.80066,20.66087,20.88291
+CIC-IIoT-2025,one attack detector (knee),1,55,"compiled, batch",13.14,0.20494,0.20314,0.20656
+CIC-IIoT-2025,one multi-class model (knee),1,1152,"compiled, batch",115.28,1.82166,1.79778,1.8395
+CIC-IIoT-2025,tactic bank (knee),4,438,"compiled, batch",56.47,0.90392,0.89832,0.90991
+CIC-IIoT-2025,technique bank (ceiling),19,5024,"compiled, batch",1547.64,23.29976,23.12273,23.48735
+CIC-IIoT-2025,technique bank (knee),19,689,"compiled, batch",166.74,2.70708,2.69869,2.74102
+CICIoMT2024,one attack detector (ceiling),1,6411,"compiled, batch",1164.29,17.19586,16.99431,17.32706
+CICIoMT2024,one attack detector (knee),1,6,"compiled, batch",4.64,0.07432,0.07354,0.07483
+CICIoMT2024,one multi-class model (knee),1,604,"compiled, batch",45.51,0.76136,0.75538,0.76385
+CICIoMT2024,tactic bank (knee),2,14,"compiled, batch",8.37,0.1354,0.13354,0.13775
+CICIoMT2024,technique bank (ceiling),7,132,"compiled, batch",45.89,0.74241,0.73986,0.74827
+CICIoMT2024,technique bank (knee),7,29,"compiled, batch",27.84,0.43554,0.43375,0.44069
+CICIoT2023,one attack detector (ceiling),1,8455,"compiled, batch",1876.02,26.40008,26.1727,26.60476
+CICIoT2023,one attack detector (knee),1,1011,"compiled, batch",386.94,5.76339,5.69972,5.78616
+CICIoT2023,one multi-class model (knee),1,13911,"compiled, batch",24089.48,294.80189,291.77287,297.2945
+CICIoT2023,tactic bank (knee),4,5433,"compiled, batch",1140.71,16.73503,16.56211,16.86746
+CICIoT2023,technique bank (ceiling),19,20514,"compiled, batch",5377.96,75.96879,75.40283,76.74638
+CICIoT2023,technique bank (knee),19,4012,"compiled, batch",706.03,10.64559,10.55485,10.6869
+CIC-IIoT-2025,one attack detector (ceiling),1,7881,"compiled, flow by flow",1429.89,20.64542,20.50129,20.89113
+CIC-IIoT-2025,one attack detector (knee),1,55,"compiled, flow by flow",13.19,0.20569,0.20464,0.20652
+CIC-IIoT-2025,one multi-class model (knee),1,1152,"compiled, flow by flow",115.07,1.82529,1.81096,1.84068
+CIC-IIoT-2025,tactic bank (knee),4,438,"compiled, flow by flow",35.32,0.58651,0.57789,0.58932
+CIC-IIoT-2025,technique bank (ceiling),19,5024,"compiled, flow by flow",2893.48,40.54976,40.18933,40.8555
+CIC-IIoT-2025,technique bank (knee),19,689,"compiled, flow by flow",72.91,1.20524,1.19254,1.21468
+CICIoMT2024,one attack detector (ceiling),1,6411,"compiled, flow by flow",1163.22,17.14122,17.00102,17.29666
+CICIoMT2024,one attack detector (knee),1,6,"compiled, flow by flow",4.68,0.07409,0.0732,0.07457
+CICIoMT2024,one multi-class model (knee),1,604,"compiled, flow by flow",45.55,0.76012,0.75756,0.7688
+CICIoMT2024,tactic bank (knee),2,14,"compiled, flow by flow",6.52,0.10541,0.10433,0.10614
+CICIoMT2024,technique bank (ceiling),7,132,"compiled, flow by flow",24.81,0.42145,0.41721,0.42466
+CICIoMT2024,technique bank (knee),7,29,"compiled, flow by flow",14.86,0.24442,0.2423,0.24674
+CICIoT2023,one attack detector (ceiling),1,8455,"compiled, flow by flow",1878.38,26.45591,26.23401,26.73641
+CICIoT2023,one attack detector (knee),1,1011,"compiled, flow by flow",386.07,5.72311,5.67939,5.77107
+CICIoT2023,one multi-class model (knee),1,13911,"compiled, flow by flow",24042.92,294.71005,290.15267,298.19286
+CICIoT2023,tactic bank (knee),4,5433,"compiled, flow by flow",1404.13,19.9436,19.81669,20.12895
+CICIoT2023,technique bank (ceiling),19,20514,"compiled, flow by flow",16020.73,198.87022,195.2918,201.20623
+CICIoT2023,technique bank (knee),19,4012,"compiled, flow by flow",769.0,11.18379,11.0674,11.24785
+CIC-IIoT-2025,one attack detector (ceiling),1,7881,"library, one flow per call",53325.12,794.81177,787.50144,815.88051
+CIC-IIoT-2025,one attack detector (knee),1,55,"library, one flow per call",41587.67,612.05012,602.6889,626.99198
+CIC-IIoT-2025,one multi-class model (knee),1,1152,"library, one flow per call",45623.65,673.79155,663.47964,687.18023
+CIC-IIoT-2025,tactic bank (knee),4,438,"library, one flow per call",156976.24,2305.56728,2281.81144,2367.33133
+CIC-IIoT-2025,technique bank (ceiling),19,5024,"library, one flow per call",763768.68,11368.12637,11282.05137,11608.09604
+CIC-IIoT-2025,technique bank (knee),19,689,"library, one flow per call",724750.18,10864.81209,10672.89994,11011.27854
+CICIoMT2024,one attack detector (ceiling),1,6411,"library, one flow per call",51982.96,789.85481,781.30473,807.18904
+CICIoMT2024,one attack detector (knee),1,6,"library, one flow per call",41443.0,611.92929,600.92363,620.32763
+CICIoMT2024,one multi-class model (knee),1,604,"library, one flow per call",45270.41,668.2395,662.16168,681.01243
+CICIoMT2024,tactic bank (knee),2,14,"library, one flow per call",79841.39,1174.03185,1159.36689,1198.10097
+CICIoMT2024,technique bank (ceiling),7,132,"library, one flow per call",268593.27,4043.14046,3978.7927,4070.33921
+CICIoMT2024,technique bank (knee),7,29,"library, one flow per call",271038.07,4080.7699,4008.2342,4099.06394
+CICIoT2023,one attack detector (ceiling),1,8455,"library, one flow per call",53822.61,816.38885,805.44648,826.60433
+CICIoT2023,one attack detector (knee),1,1011,"library, one flow per call",46196.07,690.92936,684.34741,701.58977
+CICIoT2023,one multi-class model (knee),1,13911,"library, one flow per call",104554.88,1639.9819,1625.31354,1668.66265
+CICIoT2023,tactic bank (knee),4,5433,"library, one flow per call",170314.62,2573.79482,2508.19659,2602.72109
+CICIoT2023,technique bank (ceiling),19,20514,"library, one flow per call",793028.19,11990.67984,11694.3458,12214.48646
+CICIoT2023,technique bank (knee),19,4012,"library, one flow per call",740992.19,11007.82797,10914.17964,11190.53103

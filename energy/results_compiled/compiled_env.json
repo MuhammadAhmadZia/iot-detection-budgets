@@ -1,0 +1,25 @@
+{
+  "date_utc": "2026-12-22 12:59 UTC",
+  "cpu": "Intel(R) Core(TM) i5-8500 CPU @ 3.00GHz",
+  "machine": "x86_64",
+  "logical_cpus": 6,
+  "kernel": "7.0.0-48-generic",
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "lightgbm": "4.7.0",
+  "gcc": "15.2.0",
+  "measurement": "rapl",
+  "rapl_packages": 1,
+  "pinned_core": 5,
+  "governor": "powersave",
+  "settings": {
+    "repeats": 30,
+    "window_s": 0.3,
+    "idle_s": 2.0,
+    "idle_every": 20,
+    "seed": 2026,
+    "warmup_s": 5.0,
+    "cflags": "-O2 -fPIC -shared"
+  },
+  "quick_mode": false
+}

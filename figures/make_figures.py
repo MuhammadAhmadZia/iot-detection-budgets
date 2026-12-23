@@ -1,6 +1,6 @@
 """Builds Figures 1-6 of the detection-budget paper from the study's result tables.
 Usage: python make_figures.py DATA_DIR OUT_DIR
-DATA_DIR holds the CSV files written by detection_budget_full_v4.ipynb plus energy_schemes.csv and energy_types.csv."""
+DATA_DIR holds the CSV files written by detection_budget_full_v4.ipynb plus the energy_*.csv files."""
 import sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -231,30 +231,39 @@ fig.legend(handles=h, loc="upper left", bbox_to_anchor=(0.2, 1.0), ncol=5, handl
 save(fig, "Fig5_history")
 
 # ---------- Figure 6: energy ----------
-fig, axs = plt.subplots(1, 2, figsize=(W, 2.95)); fig.subplots_adjust(left=0.085, right=0.985, bottom=0.165, top=0.86, wspace=0.27)
+ctyp = pd.read_csv(DATA / "energy_compiled_types.csv").merge(etyp[["dataset", "attack_type", "kind", "comparisons"]], on=["dataset", "attack_type", "kind"])
+csch = pd.read_csv(DATA / "energy_compiled_schemes.csv")
+fig, axs = plt.subplots(1, 2, figsize=(W, 3.2), gridspec_kw=dict(width_ratios=[1, 1.02]))
+fig.subplots_adjust(left=0.085, right=0.985, bottom=0.15, top=0.83, wspace=0.62)
 ax = axs[0]
 for d in D:
-    g = etyp[etyp.dataset == d]
-    ax.scatter(g.comparisons, g.net_uj, s=17, marker=MK[d], facecolor=COL[d], edgecolor="white", lw=0.4, label=NAME[d])
-k = np.polyfit(etyp.comparisons, etyp.net_uj, 1); xx = np.logspace(0, 3.1, 100); ax.plot(xx, k[1] + k[0] * xx, color="#C9CED4", lw=1.2, zorder=0)
-print("batch fit: %.2f + %.4f per comparison" % (k[1], k[0]))
-log_nodes(ax); ax.set_yscale("log"); ax.set_xlim(0.7, 2000); ax.set_ylim(7, 260)
-ax.yaxis.set_major_locator(mpl.ticker.FixedLocator([10, 30, 100])); ax.yaxis.set_major_formatter(mpl.ticker.FixedFormatter(["10", "30", "100"])); ax.yaxis.set_minor_formatter(mpl.ticker.NullFormatter())
+    g, h = etyp[etyp.dataset == d], ctyp[ctyp.dataset == d]
+    ax.scatter(g.comparisons, g.net_uj, s=17, marker=MK[d], facecolor=COL[d], edgecolor="white", lw=0.4)
+    ax.scatter(h.comparisons, h.net_uj, s=15, marker=MK[d], facecolor="white", edgecolor=COL[d], lw=0.8)
+log_nodes(ax); ax.set_yscale("log"); ax.set_xlim(0.7, 2000); ax.set_ylim(0.007, 500)
+ax.yaxis.set_major_locator(mpl.ticker.FixedLocator([0.01, 0.1, 1, 10, 100])); ax.yaxis.set_major_formatter(mpl.ticker.FixedFormatter(["0.01", "0.1", "1", "10", "100"])); ax.yaxis.set_minor_formatter(mpl.ticker.NullFormatter())
 ax.set_xlabel("Node comparisons per flow (trees × depth)"); ax.set_ylabel("Net energy per flow (µJ)")
-ax.legend(loc="upper left", handletextpad=0.1, borderaxespad=0.1)
-ax.set_title("(a) One detector, batches of 2,000 flows", pad=9)
+ax.text(1, 17, "LightGBM library", color="#1A1A1A"); ax.text(30, 0.045, "compiled to C", color="#1A1A1A")
+ax.set_title("(a) One detector, batch mode", pad=6)
 ax = axs[1]
-s = esch[esch["mode"] == "single row"]
-for d in D:
-    g = s[s.dataset == d]
-    ax.scatter(g.models, g.net_uj / 1000, s=22, marker=MK[d], facecolor=COL[d], edgecolor="white", lw=0.4, zorder=3)
-A = np.c_[np.ones(len(s)), s.models, s.split_nodes / 1000.0]; w = np.linalg.lstsq(A, s.net_uj, rcond=None)[0]
-xx = np.array([1, 19]); ax.plot(xx, (w[0] + w[1] * xx) / 1000, color="#C9CED4", lw=1.2, zorder=1)
-ax.text(11.6, 6.0, "%.0f µJ per model call" % w[1], color=GREY, ha="left", va="top")
-ax.set_xlim(0, 20.5); ax.set_ylim(0, 13.5); ax.set_xticks([1, 4, 7, 19]); ax.set_xlabel("Models run per flow"); ax.set_ylabel("Net energy per flow (mJ)")
-ax.annotate("19-detector banks", (19, 12.0), xytext=(-9, 2), textcoords="offset points", ha="right", color="#1A1A1A")
-ax.annotate("single detectors and\nmulti-class models", (1, 1.74), xytext=(2, 62), textcoords="offset points", ha="left", color="#1A1A1A",
-            arrowprops=dict(arrowstyle="-", lw=0.6, color=GREY, shrinkB=3))
-ax.set_title("(b) Deployment schemes, one flow per call", pad=9)
+lib = esch[esch["mode"] == "single row"].set_index(["dataset", "scheme"]).net_uj
+com = csch[csch["mode"] == "compiled, flow by flow"].set_index(["dataset", "scheme"]).net_uj
+ref, y, ticks = "one attack detector (knee)", 0.0, []
+for sch, lab in (("technique bank (knee)", "Bank per attack,\nbudget size"), ("one multi-class model (knee)", "One multi-class\nmodel"), ("one attack detector (ceiling)", "One detector,\nbest size")):
+    ticks.append((y + 1, lab))
+    for d in D:
+        a, b = lib[d, sch] / lib[d, ref], com[d, sch] / com[d, ref]
+        ax.plot([a, b], [y, y], color="#C9CED4", lw=1.6, zorder=1)
+        ax.scatter(a, y, s=26, marker=MK[d], color=COL[d], zorder=4)
+        ax.scatter(b, y, s=26, marker=MK[d], facecolor="white", edgecolor=COL[d], lw=1.1, zorder=3)
+        ax.text(b * (1.25 if b > a else 1 / 1.25), y, ("%.0f" if b >= 9.95 else "%.1f") % b, color="#1A1A1A", va="center", ha="left" if b > a else "right", fontsize=7.5)
+        print("%s | %s | library %.2f | compiled %.2f" % (d, sch, a, b)); y += 1
+    y += 0.8
+ax.set_xscale("log"); ax.set_xlim(0.9, 600); ax.set_ylim(y - 1.1, -0.7); ax.set_yticks([p for p, _ in ticks], [t for _, t in ticks]); ax.tick_params(axis="y", length=0)
+ax.xaxis.set_major_locator(mpl.ticker.FixedLocator([1, 10, 100])); ax.xaxis.set_major_formatter(mpl.ticker.FixedFormatter(["1", "10", "100"])); ax.xaxis.set_minor_formatter(mpl.ticker.NullFormatter())
+ax.axvline(1, color="#C9CED4", lw=0.8, zorder=0); ax.spines["left"].set_visible(False)
+ax.set_xlabel("Energy relative to one detector of budget size"); ax.set_title("(b) Deployment schemes, flow by flow", pad=6)
+h = [plt.Line2D([], [], marker=MK[d], color=COL[d], ls="", ms=5, label=NAME[d]) for d in D]
+h += [plt.Line2D([], [], marker="o", color=GREY, ls="", ms=5, label="LightGBM library"), plt.Line2D([], [], marker="o", mfc="white", mec=GREY, ls="", ms=5, label="compiled to C")]
+fig.legend(handles=h, loc="upper left", bbox_to_anchor=(0.07, 1.0), ncol=5, handletextpad=0.1, columnspacing=1.2)
 save(fig, "Fig6_energy")
-print("single-row fit: intercept %.1f, per model %.1f, per 1,000 nodes %.1f" % tuple(w))

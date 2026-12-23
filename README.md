@@ -18,7 +18,8 @@ The *detection budget* of an attack is the smallest of 45 model sizes whose vali
 | `energy/energy_linux_v4.py` | Energy of the detectors in the LightGBM library, from the RAPL counters |
 | `energy/energy_compiled_v5.py` | Energy of the same detectors compiled to C |
 | `energy/energy_export_v4.zip` | The exported models and 2,000 test rows per testbed that both scripts read |
-| `energy/results_library/` | Results of the library measurement on an Intel Core i5-8500 |
+| `energy/results_library/` | Every measurement and the summary of the library run on an Intel Core i5-8500 |
+| `energy/results_compiled/` | Every measurement and the summary of the compiled run on the same machine |
 | `figures/` | The figures and the script that draws them |
 
 In the code and tables, *technique* means attack type, *knee* means the budget detector and *ceiling* means the best detector.
@@ -53,7 +54,8 @@ Without `sudo` the scripts measure time only.
 The study was run on Google Colab (LightGBM 4.6.0, scikit-learn 1.6.1) and again on a second machine (LightGBM 4.7.0, scikit-learn 1.9.1).
 Both runs gave the same budgets and test scores. The files in `results/` come from the second run, whose environment is in `results/env.json`.
 Prediction times in `results/cost.csv` belong to that machine and are not used in the paper.
-`energy_types.csv` and `energy_schemes.csv` are extracted from `energy/results_library/ENERGY_RESULTS.md`.
+`energy_types.csv` and `energy_schemes.csv` are extracted from `energy/results_library/`, and the two `energy_compiled_*.csv` files from `energy/results_compiled/`.
+In `energy_schemes.csv` the mode `single row` is the library called once per flow.
 
 ## Data source and licenses
 
